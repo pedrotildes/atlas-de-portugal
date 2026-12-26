@@ -1,0 +1,1099 @@
+{
+ "rotulo": "Estação",
+ "ordem": [
+  "Ano inteiro",
+  "Inverno (dez–fev)",
+  "Primavera (mar–mai)",
+  "Verão (jun–ago)",
+  "Outono (set–nov)"
+ ],
+ "variantes": {
+  "Ano inteiro": {
+   "ordem": [
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-1.png",
+     "classesPresentes": [
+      1
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-2.png",
+     "classesPresentes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-3.png",
+     "classesPresentes": [
+      2,
+      3,
+      4
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-4.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-5.png",
+     "classesPresentes": [
+      2,
+      3,
+      4
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--1-6.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,5 °C"
+    },
+    {
+     "cor": "#fff2ac",
+     "rotulo": "+0,5 – +1 °C"
+    },
+    {
+     "cor": "#ffe48d",
+     "rotulo": "+1 – +1,5 °C"
+    },
+    {
+     "cor": "#fed26f",
+     "rotulo": "+1,5 – +2 °C"
+    },
+    {
+     "cor": "#feb650",
+     "rotulo": "+2 – +2,5 °C"
+    },
+    {
+     "cor": "#fe9b42",
+     "rotulo": "+2,5 – +3 °C"
+    },
+    {
+     "cor": "#fd7835",
+     "rotulo": "+3 – +3,5 °C"
+    },
+    {
+     "cor": "#fa4a29",
+     "rotulo": "+3,5 – +4 °C"
+    },
+    {
+     "cor": "#e8271f",
+     "rotulo": "+4 – +4,5 °C"
+    },
+    {
+     "cor": "#ce0d23",
+     "rotulo": "+4,5 – +5 °C"
+    },
+    {
+     "cor": "#ac0027",
+     "rotulo": "+5 – +5,5 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ +5,5 °C"
+    }
+   ]
+  },
+  "Inverno (dez–fev)": {
+   "ordem": [
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-1.png",
+     "classesPresentes": [
+      1
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-2.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-3.png",
+     "classesPresentes": [
+      2,
+      3
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-4.png",
+     "classesPresentes": [
+      1
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-5.png",
+     "classesPresentes": [
+      2,
+      3
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--2-6.png",
+     "classesPresentes": [
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,5 °C"
+    },
+    {
+     "cor": "#fff2ac",
+     "rotulo": "+0,5 – +1 °C"
+    },
+    {
+     "cor": "#ffe48d",
+     "rotulo": "+1 – +1,5 °C"
+    },
+    {
+     "cor": "#fed26f",
+     "rotulo": "+1,5 – +2 °C"
+    },
+    {
+     "cor": "#feb650",
+     "rotulo": "+2 – +2,5 °C"
+    },
+    {
+     "cor": "#fe9b42",
+     "rotulo": "+2,5 – +3 °C"
+    },
+    {
+     "cor": "#fd7835",
+     "rotulo": "+3 – +3,5 °C"
+    },
+    {
+     "cor": "#fa4a29",
+     "rotulo": "+3,5 – +4 °C"
+    },
+    {
+     "cor": "#e8271f",
+     "rotulo": "+4 – +4,5 °C"
+    },
+    {
+     "cor": "#ce0d23",
+     "rotulo": "+4,5 – +5 °C"
+    },
+    {
+     "cor": "#ac0027",
+     "rotulo": "+5 – +5,5 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ +5,5 °C"
+    }
+   ]
+  },
+  "Primavera (mar–mai)": {
+   "ordem": [
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-1.png",
+     "classesPresentes": [
+      0,
+      1
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-2.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-3.png",
+     "classesPresentes": [
+      1,
+      2,
+      3
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-4.png",
+     "classesPresentes": [
+      0,
+      1
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-5.png",
+     "classesPresentes": [
+      2,
+      3,
+      4
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--3-6.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,5 °C"
+    },
+    {
+     "cor": "#fff2ac",
+     "rotulo": "+0,5 – +1 °C"
+    },
+    {
+     "cor": "#ffe48d",
+     "rotulo": "+1 – +1,5 °C"
+    },
+    {
+     "cor": "#fed26f",
+     "rotulo": "+1,5 – +2 °C"
+    },
+    {
+     "cor": "#feb650",
+     "rotulo": "+2 – +2,5 °C"
+    },
+    {
+     "cor": "#fe9b42",
+     "rotulo": "+2,5 – +3 °C"
+    },
+    {
+     "cor": "#fd7835",
+     "rotulo": "+3 – +3,5 °C"
+    },
+    {
+     "cor": "#fa4a29",
+     "rotulo": "+3,5 – +4 °C"
+    },
+    {
+     "cor": "#e8271f",
+     "rotulo": "+4 – +4,5 °C"
+    },
+    {
+     "cor": "#ce0d23",
+     "rotulo": "+4,5 – +5 °C"
+    },
+    {
+     "cor": "#ac0027",
+     "rotulo": "+5 – +5,5 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ +5,5 °C"
+    }
+   ]
+  },
+  "Verão (jun–ago)": {
+   "ordem": [
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-1.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-2.png",
+     "classesPresentes": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-3.png",
+     "classesPresentes": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-4.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-5.png",
+     "classesPresentes": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--4-6.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,5 °C"
+    },
+    {
+     "cor": "#fff2ac",
+     "rotulo": "+0,5 – +1 °C"
+    },
+    {
+     "cor": "#ffe48d",
+     "rotulo": "+1 – +1,5 °C"
+    },
+    {
+     "cor": "#fed26f",
+     "rotulo": "+1,5 – +2 °C"
+    },
+    {
+     "cor": "#feb650",
+     "rotulo": "+2 – +2,5 °C"
+    },
+    {
+     "cor": "#fe9b42",
+     "rotulo": "+2,5 – +3 °C"
+    },
+    {
+     "cor": "#fd7835",
+     "rotulo": "+3 – +3,5 °C"
+    },
+    {
+     "cor": "#fa4a29",
+     "rotulo": "+3,5 – +4 °C"
+    },
+    {
+     "cor": "#e8271f",
+     "rotulo": "+4 – +4,5 °C"
+    },
+    {
+     "cor": "#ce0d23",
+     "rotulo": "+4,5 – +5 °C"
+    },
+    {
+     "cor": "#ac0027",
+     "rotulo": "+5 – +5,5 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ +5,5 °C"
+    }
+   ]
+  },
+  "Outono (set–nov)": {
+   "ordem": [
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-1.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-2.png",
+     "classesPresentes": [
+      2,
+      3,
+      4
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-3.png",
+     "classesPresentes": [
+      3,
+      4
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-4.png",
+     "classesPresentes": [
+      1,
+      2
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-5.png",
+     "classesPresentes": [
+      3,
+      4,
+      5
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-aquecimento--5-6.png",
+     "classesPresentes": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,5 °C"
+    },
+    {
+     "cor": "#fff2ac",
+     "rotulo": "+0,5 – +1 °C"
+    },
+    {
+     "cor": "#ffe48d",
+     "rotulo": "+1 – +1,5 °C"
+    },
+    {
+     "cor": "#fed26f",
+     "rotulo": "+1,5 – +2 °C"
+    },
+    {
+     "cor": "#feb650",
+     "rotulo": "+2 – +2,5 °C"
+    },
+    {
+     "cor": "#fe9b42",
+     "rotulo": "+2,5 – +3 °C"
+    },
+    {
+     "cor": "#fd7835",
+     "rotulo": "+3 – +3,5 °C"
+    },
+    {
+     "cor": "#fa4a29",
+     "rotulo": "+3,5 – +4 °C"
+    },
+    {
+     "cor": "#e8271f",
+     "rotulo": "+4 – +4,5 °C"
+    },
+    {
+     "cor": "#ce0d23",
+     "rotulo": "+4,5 – +5 °C"
+    },
+    {
+     "cor": "#ac0027",
+     "rotulo": "+5 – +5,5 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ +5,5 °C"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/clima--cenario-aquecimento--consulta.json"
+}

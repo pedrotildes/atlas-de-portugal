@@ -1,0 +1,219 @@
+{
+ "ordem": [
+  "1900",
+  "1925",
+  "1950",
+  "1975",
+  "2000",
+  "2027"
+ ],
+ "periodos": {
+  "1900": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "1925": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "1950": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "1975": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "2000": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "2027": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--declinacao--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#1f1147",
+   "rotulo": "< -24 °"
+  },
+  {
+   "cor": "#3d2a8c",
+   "rotulo": "-24 – -20 °"
+  },
+  {
+   "cor": "#4f57b8",
+   "rotulo": "-20 – -16 °"
+  },
+  {
+   "cor": "#5b86d0",
+   "rotulo": "-16 – -12 °"
+  },
+  {
+   "cor": "#83b1de",
+   "rotulo": "-12 – -8 °"
+  },
+  {
+   "cor": "#b5d3ea",
+   "rotulo": "-8 – -4 °"
+  },
+  {
+   "cor": "#dfeaf2",
+   "rotulo": "-4 – 0 °"
+  },
+  {
+   "cor": "#f2b46b",
+   "rotulo": "≥ 0 °"
+  }
+ ],
+ "consulta": "dados/imagens/magnetismo--declinacao--consulta.json"
+}

@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.3742219671279,
+   42.20922297005775
+  ],
+  [
+   -6.146646227147186,
+   42.20922297005775
+  ],
+  [
+   -6.146646227147186,
+   36.81873382634312
+  ],
+  [
+   -11.3742219671279,
+   36.81873382634312
+  ]
+ ],
+ "imagem": "dados/imagens/pnpot--sistema-social.png",
+ "legenda": "dados/imagens/pnpot--sistema-social-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 319.89216052496835,
+  "concordancia": 0.973
+ }
+}

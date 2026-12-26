@@ -1,0 +1,162 @@
+{
+ "ordem": [
+  "1561 · Fernando Álvaro Seco",
+  "1662 · Pedro Teixeira",
+  "1762 · Thomas Jefferys",
+  "1808 · estradas militares",
+  "1865 · Filipe Folque"
+ ],
+ "periodos": {
+  "1561 · Fernando Álvaro Seco": {
+   "coordenadas": [
+    [
+     -9.95,
+     42.3
+    ],
+    [
+     -5.95,
+     42.3
+    ],
+    [
+     -5.95,
+     36.75
+    ],
+    [
+     -9.95,
+     36.75
+    ]
+   ],
+   "imagem": "dados/imagens/mapas-antigos--folhas--1.jpg"
+  },
+  "1662 · Pedro Teixeira": {
+   "coordenadas": [
+    [
+     -9.95,
+     42.3
+    ],
+    [
+     -5.95,
+     42.3
+    ],
+    [
+     -5.95,
+     36.75
+    ],
+    [
+     -9.95,
+     36.75
+    ]
+   ],
+   "imagem": "dados/imagens/mapas-antigos--folhas--2.jpg"
+  },
+  "1762 · Thomas Jefferys": {
+   "coordenadas": [
+    [
+     -9.95,
+     42.3
+    ],
+    [
+     -5.95,
+     42.3
+    ],
+    [
+     -5.95,
+     39.58052163691687
+    ],
+    [
+     -9.95,
+     39.58052163691687
+    ]
+   ],
+   "imagem": "dados/imagens/mapas-antigos--folhas--3-1.jpg",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -9.95,
+       39.58052163691687
+      ],
+      [
+       -5.95,
+       39.58052163691687
+      ],
+      [
+       -5.95,
+       36.75
+      ],
+      [
+       -9.95,
+       36.75
+      ]
+     ],
+     "imagem": "dados/imagens/mapas-antigos--folhas--3-2.jpg"
+    }
+   ]
+  },
+  "1808 · estradas militares": {
+   "coordenadas": [
+    [
+     -9.95,
+     42.3
+    ],
+    [
+     -5.95,
+     42.3
+    ],
+    [
+     -5.95,
+     36.75
+    ],
+    [
+     -9.95,
+     36.75
+    ]
+   ],
+   "imagem": "dados/imagens/mapas-antigos--folhas--4.jpg"
+  },
+  "1865 · Filipe Folque": {
+   "coordenadas": [
+    [
+     -9.95,
+     42.3
+    ],
+    [
+     -5.95,
+     42.3
+    ],
+    [
+     -5.95,
+     39.58052163691687
+    ],
+    [
+     -9.95,
+     39.58052163691687
+    ]
+   ],
+   "imagem": "dados/imagens/mapas-antigos--folhas--5-1.jpg",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -9.95,
+       39.58052163691687
+      ],
+      [
+       -5.95,
+       39.58052163691687
+      ],
+      [
+       -5.95,
+       36.75
+      ],
+      [
+       -9.95,
+       36.75
+      ]
+     ],
+     "imagem": "dados/imagens/mapas-antigos--folhas--5-2.jpg"
+    }
+   ]
+  }
+ }
+}

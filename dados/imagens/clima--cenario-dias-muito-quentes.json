@@ -1,0 +1,259 @@
+{
+ "ordem": [
+  "Referência 1971–2000",
+  "RCP4.5 · 2011–2040",
+  "RCP4.5 · 2041–2070",
+  "RCP4.5 · 2071–2100",
+  "RCP8.5 · 2011–2040",
+  "RCP8.5 · 2041–2070",
+  "RCP8.5 · 2071–2100"
+ ],
+ "periodos": {
+  "Referência 1971–2000": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--1.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "RCP4.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--2.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "RCP4.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--3.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "RCP4.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--4.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "RCP8.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--5.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "RCP8.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--6.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "RCP8.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-muito-quentes--7.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#ffffcc",
+   "rotulo": "0 dias"
+  },
+  {
+   "cor": "#ffeda0",
+   "rotulo": "1–4 dias"
+  },
+  {
+   "cor": "#fed976",
+   "rotulo": "5–9 dias"
+  },
+  {
+   "cor": "#feb24c",
+   "rotulo": "10–19 dias"
+  },
+  {
+   "cor": "#fd8d3c",
+   "rotulo": "20–29 dias"
+  },
+  {
+   "cor": "#fc4e2a",
+   "rotulo": "30–44 dias"
+  },
+  {
+   "cor": "#e31a1c",
+   "rotulo": "45–59 dias"
+  },
+  {
+   "cor": "#bd0026",
+   "rotulo": "60–89 dias"
+  },
+  {
+   "cor": "#800026",
+   "rotulo": "≥ 90 dias"
+  }
+ ],
+ "consulta": "dados/imagens/clima--cenario-dias-muito-quentes--consulta.json"
+}

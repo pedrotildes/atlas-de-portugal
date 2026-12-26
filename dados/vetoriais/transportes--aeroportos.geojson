@@ -1,0 +1,22 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.11669,39.67133]},"properties":{"name":"Aérodromo da Ilha do Corvo","iata":"CVU"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.71611,38.52039]},"properties":{"name":"Aeroporto da Horta","iata":"HOR"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.77368,32.69884]},"properties":{"name":"Aeroporto Internacional da Madeira - Cristiano Ronaldo","iata":"FNC"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.16847,36.97189]},"properties":{"name":"Aeroporto de Santa Maria","iata":"SMA"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.58418,37.14918]},"properties":{"name":"Aeródromo Municipal de Portimão","iata":"PRM"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.97058,37.01751]},"properties":{"name":"Aeroporto Gago Coutinho","iata":"FAO"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.92654,38.07731]},"properties":{"name":"Aeroporto de Beja","iata":"BYJ"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.35559,38.72512]},"properties":{"name":"Aeródromo Municipal de Cascais","iata":"CAT"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.13601,38.78099]},"properties":{"name":"Aeroporto Humberto Delgado","iata":"LIS"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.67819,41.24883]},"properties":{"name":"Aeroporto Francisco Sá Carneiro","iata":"OPO"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.88703,40.72547]},"properties":{"name":"Aeródromo Municipal Gonçalves Lobato","iata":"VSE"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.72041,41.27427]},"properties":{"name":"Aeródromo Municipal de Vila Real","iata":"VRL"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-6.70721,41.85727]},"properties":{"name":"Aeródromo Municipal de Bragança","iata":"BGC"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.13144,39.45559]},"properties":{"name":"Aeroporto das Flores","iata":"FLW"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.44289,38.55381]},"properties":{"name":"Aeroporto da Ilha do Pico","iata":"PIX"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.17447,38.66499]},"properties":{"name":"Aeródromo da Ilha de São Jorge","iata":"SJZ"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-27.08786,38.75543]},"properties":{"name":"Aeroporto Internacional das Lajes","iata":"TER"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.03004,39.09192]},"properties":{"name":"Aeródromo da Ilha Graciosa","iata":"GRW"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.3506,33.07364]},"properties":{"name":"Aeroporto do Porto Santo","iata":"PXO"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.69823,37.74315]},"properties":{"name":"Aeroporto João Paulo II","iata":"PDL"}}
+]}

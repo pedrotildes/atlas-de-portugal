@@ -1,0 +1,393 @@
+{
+ "ordem": [
+  "1978/79",
+  "1988/89",
+  "1995/96",
+  "2000/01",
+  "2004/05",
+  "2009/10",
+  "2011/12",
+  "2014/15",
+  "2021/22",
+  "2025/26"
+ ],
+ "periodos": {
+  "1978/79": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "1988/89": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "1995/96": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "2000/01": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "2004/05": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "2009/10": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "2011/12": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "2014/15": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "2021/22": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--9-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "2025/26": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--invernos--10-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#1c2f6e",
+   "rotulo": "< 992 hPa"
+  },
+  {
+   "cor": "#27498f",
+   "rotulo": "992 – 996 hPa"
+  },
+  {
+   "cor": "#3a68b0",
+   "rotulo": "996 – 1000 hPa"
+  },
+  {
+   "cor": "#5f8cc9",
+   "rotulo": "1000 – 1004 hPa"
+  },
+  {
+   "cor": "#8fb2dd",
+   "rotulo": "1004 – 1008 hPa"
+  },
+  {
+   "cor": "#c2d7ec",
+   "rotulo": "1008 – 1012 hPa"
+  },
+  {
+   "cor": "#efefea",
+   "rotulo": "1012 – 1016 hPa"
+  },
+  {
+   "cor": "#fbdcb0",
+   "rotulo": "1016 – 1020 hPa"
+  },
+  {
+   "cor": "#f5b565",
+   "rotulo": "1020 – 1024 hPa"
+  },
+  {
+   "cor": "#e58a2c",
+   "rotulo": "1024 – 1028 hPa"
+  },
+  {
+   "cor": "#b85b10",
+   "rotulo": "≥ 1028 hPa"
+  }
+ ],
+ "consulta": "dados/imagens/anticiclone--invernos--consulta.json"
+}

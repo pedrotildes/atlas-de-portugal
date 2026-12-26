@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -12.053818865691758,
+   42.1685244617235
+  ],
+  [
+   -5.970813783117007,
+   42.1685244617235
+  ],
+  [
+   -5.970813783117007,
+   36.86959611306089
+  ],
+  [
+   -12.053818865691758,
+   36.86959611306089
+  ]
+ ],
+ "imagem": "dados/imagens/ordenamento--vulnerabilidades.png",
+ "legenda": "dados/imagens/ordenamento--vulnerabilidades-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 330.7050709188589,
+  "concordancia": 0.935
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -10.4,
+     42.5
+    ],
+    [
+     -6,
+     42.5
+    ],
+    [
+     -6,
+     35.900000000000006
+    ],
+    [
+     -10.4,
+     35.900000000000006
+    ]
+   ],
+   "imagem": "dados/imagens/idade-gelo--costa-glaciar--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -17.4,
+       33.2
+      ],
+      [
+       -16.099999999999998,
+       33.2
+      ],
+      [
+       -16.099999999999998,
+       32.300000000000004
+      ],
+      [
+       -17.4,
+       32.300000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/idade-gelo--costa-glaciar--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -31.4,
+       39.9
+      ],
+      [
+       -24.899999999999995,
+       39.9
+      ],
+      [
+       -24.899999999999995,
+       36.800000000000004
+      ],
+      [
+       -31.4,
+       36.800000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/idade-gelo--costa-glaciar--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#f6e8c3",
+   "rotulo": "0 a 20 m"
+  },
+  {
+   "cor": "#dfc27d",
+   "rotulo": "20 a 60 m"
+  },
+  {
+   "cor": "#bf812d",
+   "rotulo": "60 a 100 m"
+  },
+  {
+   "cor": "#8c510a",
+   "rotulo": "100 a 140 m"
+  }
+ ],
+ "consulta": "dados/imagens/idade-gelo--costa-glaciar--consulta.json"
+}

@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.371276197285544,
+   42.23697722896401
+  ],
+  [
+   -6.151666449467037,
+   42.23697722896401
+  ],
+  [
+   -6.151666449467037,
+   36.83055189498108
+  ],
+  [
+   -11.371276197285544,
+   36.83055189498108
+  ]
+ ],
+ "imagem": "dados/imagens/economia--pnpot-sistema-economico.png",
+ "legenda": "dados/imagens/economia--pnpot-sistema-economico-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 316.7736070850398,
+  "concordancia": 0.922
+ }
+}

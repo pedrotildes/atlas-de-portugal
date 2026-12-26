@@ -1,0 +1,163 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     36.900000000000006
+    ],
+    [
+     -9.6,
+     36.900000000000006
+    ]
+   ],
+   "imagem": "dados/imagens/tectonica-geomorfologia--formas-relevo--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -31.32,
+       39.75
+      ],
+      [
+       -31.000000000000004,
+       39.75
+      ],
+      [
+       -31.000000000000004,
+       39.35
+      ],
+      [
+       -31.32,
+       39.35
+      ]
+     ],
+     "imagem": "dados/imagens/tectonica-geomorfologia--formas-relevo--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -28.88,
+       39.12
+      ],
+      [
+       -26.98,
+       39.12
+      ],
+      [
+       -26.98,
+       38.35
+      ],
+      [
+       -28.88,
+       38.35
+      ]
+     ],
+     "imagem": "dados/imagens/tectonica-geomorfologia--formas-relevo--1-3.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -25.9,
+       37.92
+      ],
+      [
+       -24.98,
+       37.92
+      ],
+      [
+       -24.98,
+       36.900000000000006
+      ],
+      [
+       -25.9,
+       36.900000000000006
+      ]
+     ],
+     "imagem": "dados/imagens/tectonica-geomorfologia--formas-relevo--1-4.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -17.3,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       32.38
+      ],
+      [
+       -17.3,
+       32.38
+      ]
+     ],
+     "imagem": "dados/imagens/tectonica-geomorfologia--formas-relevo--1-5.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#d9ecb3",
+   "rotulo": "Planícies"
+  },
+  {
+   "cor": "#b4d98a",
+   "rotulo": "Planícies onduladas"
+  },
+  {
+   "cor": "#f4e3a1",
+   "rotulo": "Planícies com colinas"
+  },
+  {
+   "cor": "#e9c46a",
+   "rotulo": "Planícies com montanhas"
+  },
+  {
+   "cor": "#c7b299",
+   "rotulo": "Planaltos"
+  },
+  {
+   "cor": "#f0a35e",
+   "rotulo": "Colinas abertas"
+  },
+  {
+   "cor": "#c8702f",
+   "rotulo": "Montanhas abertas"
+  },
+  {
+   "cor": "#e07b6a",
+   "rotulo": "Colinas"
+  },
+  {
+   "cor": "#8c3b2b",
+   "rotulo": "Montanhas"
+  }
+ ],
+ "consulta": "dados/imagens/tectonica-geomorfologia--formas-relevo--consulta.json"
+}

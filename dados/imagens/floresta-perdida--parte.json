@@ -1,0 +1,122 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     40
+    ],
+    [
+     -9.6,
+     40
+    ]
+   ],
+   "imagem": "dados/imagens/floresta-perdida--parte--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -9.6,
+       40
+      ],
+      [
+       -6.1499999999999995,
+       40
+      ],
+      [
+       -6.1499999999999995,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/floresta-perdida--parte--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -17.3,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       32.349999999999994
+      ],
+      [
+       -17.3,
+       32.349999999999994
+      ]
+     ],
+     "imagem": "dados/imagens/floresta-perdida--parte--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#ffffe5",
+   "rotulo": "< 1 %"
+  },
+  {
+   "cor": "#fff7bc",
+   "rotulo": "1 – 5 %"
+  },
+  {
+   "cor": "#fee391",
+   "rotulo": "5 – 10 %"
+  },
+  {
+   "cor": "#fec44f",
+   "rotulo": "10 – 20 %"
+  },
+  {
+   "cor": "#fe9929",
+   "rotulo": "20 – 30 %"
+  },
+  {
+   "cor": "#ec7014",
+   "rotulo": "30 – 45 %"
+  },
+  {
+   "cor": "#cc4c02",
+   "rotulo": "45 – 60 %"
+  },
+  {
+   "cor": "#993404",
+   "rotulo": "60 – 75 %"
+  },
+  {
+   "cor": "#662506",
+   "rotulo": "≥ 75 %"
+  }
+ ],
+ "consulta": "dados/imagens/floresta-perdida--parte--consulta.json"
+}

@@ -1,0 +1,111 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.15,
+     42.2
+    ],
+    [
+     -6.15,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/povoamento--grelha-variacao--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -17.35,
+       33.15
+      ],
+      [
+       -16.2,
+       33.15
+      ],
+      [
+       -16.2,
+       32.35
+      ],
+      [
+       -17.35,
+       32.35
+      ]
+     ],
+     "imagem": "dados/imagens/povoamento--grelha-variacao--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -31.35,
+       39.8
+      ],
+      [
+       -24.95,
+       39.8
+      ],
+      [
+       -24.95,
+       36.85
+      ],
+      [
+       -31.35,
+       36.85
+      ]
+     ],
+     "imagem": "dados/imagens/povoamento--grelha-variacao--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#67001f",
+   "rotulo": "Deixou de ter residentes"
+  },
+  {
+   "cor": "#d6604d",
+   "rotulo": "Perdeu mais de 25 %"
+  },
+  {
+   "cor": "#f4a582",
+   "rotulo": "Perdeu 10 % a 25 %"
+  },
+  {
+   "cor": "#e9e2cf",
+   "rotulo": "Estável (menos de 10 % de variação)"
+  },
+  {
+   "cor": "#92c5de",
+   "rotulo": "Ganhou 10 % a 25 %"
+  },
+  {
+   "cor": "#4393c3",
+   "rotulo": "Ganhou mais de 25 %"
+  },
+  {
+   "cor": "#053061",
+   "rotulo": "Passou a ter residentes"
+  }
+ ]
+}

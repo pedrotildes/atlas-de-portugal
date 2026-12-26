@@ -1,0 +1,172 @@
+{
+ "ordem": [
+  "1900",
+  "1950",
+  "2000",
+  "2027"
+ ],
+ "periodos": {
+  "1900": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--intensidade--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "1950": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--intensidade--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "2000": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--intensidade--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "2027": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999998,
+     46
+    ],
+    [
+     -4.999999999999998,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--intensidade--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#f3eefa",
+   "rotulo": "< 40 000  nT"
+  },
+  {
+   "cor": "#dccff0",
+   "rotulo": "40 000 – 41 000  nT"
+  },
+  {
+   "cor": "#bfaae2",
+   "rotulo": "41 000 – 42 000  nT"
+  },
+  {
+   "cor": "#9f84d0",
+   "rotulo": "42 000 – 43 000  nT"
+  },
+  {
+   "cor": "#8061ba",
+   "rotulo": "43 000 – 44 000  nT"
+  },
+  {
+   "cor": "#6343a2",
+   "rotulo": "44 000 – 45 000  nT"
+  },
+  {
+   "cor": "#472a86",
+   "rotulo": "45 000 – 46 000  nT"
+  },
+  {
+   "cor": "#2c1462",
+   "rotulo": "≥ 46 000  nT"
+  }
+ ],
+ "consulta": "dados/imagens/magnetismo--intensidade--consulta.json"
+}

@@ -1,0 +1,11 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.8505,40.28011]},"properties":{"codigo":"19","nome":"Centro","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.68495,41.43291]},"properties":{"codigo":"11","nome":"Norte","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.90845,38.2028]},"properties":{"codigo":"1C","nome":"Alentejo","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-7.93756,37.18513]},"properties":{"codigo":"15","nome":"Algarve","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.62263,39.24021]},"properties":{"codigo":"1D","nome":"Oeste e Vale do Tejo","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.22479,38.82503]},"properties":{"codigo":"1A","nome":"Grande Lisboa","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.88213,38.619]},"properties":{"codigo":"1B","nome":"Península de Setúbal","nuts1":"Continente"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.48912,37.77343]},"properties":{"codigo":"20","nome":"Região Autónoma dos Açores","nuts1":"Região Autónoma dos Açores"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.98555,32.7366]},"properties":{"codigo":"30","nome":"Região Autónoma da Madeira","nuts1":"Região Autónoma da Madeira"}}
+]}

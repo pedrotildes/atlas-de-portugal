@@ -1,0 +1,64 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.15,
+     42.2
+    ],
+    [
+     -6.15,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/transportes--acesso-escola--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#d0e6f5",
+   "rotulo": "< 5 min"
+  },
+  {
+   "cor": "#9ecae1",
+   "rotulo": "5 – 10 min"
+  },
+  {
+   "cor": "#6baed6",
+   "rotulo": "10 – 15 min"
+  },
+  {
+   "cor": "#3182bd",
+   "rotulo": "15 – 20 min"
+  },
+  {
+   "cor": "#08519c",
+   "rotulo": "20 – 30 min"
+  },
+  {
+   "cor": "#08306b",
+   "rotulo": "≥ 30 min"
+  }
+ ],
+ "consulta": "dados/imagens/transportes--acesso-escola--consulta.json"
+}

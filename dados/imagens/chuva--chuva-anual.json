@@ -1,0 +1,155 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--chuva-anual--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#f7fbff",
+     "rotulo": "< 400 mm"
+    },
+    {
+     "cor": "#deebf7",
+     "rotulo": "400 – 500 mm"
+    },
+    {
+     "cor": "#c6dbef",
+     "rotulo": "500 – 600 mm"
+    },
+    {
+     "cor": "#9ecae1",
+     "rotulo": "600 – 800 mm"
+    },
+    {
+     "cor": "#6baed6",
+     "rotulo": "800 – 1000 mm"
+    },
+    {
+     "cor": "#4292c6",
+     "rotulo": "1000 – 1300 mm"
+    },
+    {
+     "cor": "#2171b5",
+     "rotulo": "1300 – 1600 mm"
+    },
+    {
+     "cor": "#084594",
+     "rotulo": "≥ 1600 mm"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--chuva-anual--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#8c510a",
+     "rotulo": "< -200 mm"
+    },
+    {
+     "cor": "#bf812d",
+     "rotulo": "-200 – -150 mm"
+    },
+    {
+     "cor": "#dfc27d",
+     "rotulo": "-150 – -100 mm"
+    },
+    {
+     "cor": "#f6e8c3",
+     "rotulo": "-100 – -50 mm"
+    },
+    {
+     "cor": "#c7eae5",
+     "rotulo": "-50 – 0 mm"
+    },
+    {
+     "cor": "#80cdc1",
+     "rotulo": "0 – +50 mm"
+    },
+    {
+     "cor": "#35978f",
+     "rotulo": "+50 – +100 mm"
+    },
+    {
+     "cor": "#01665e",
+     "rotulo": "≥ +100 mm"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/chuva--chuva-anual--consulta.json"
+}

@@ -1,0 +1,102 @@
+{
+ "ordem": [
+  "NAO baixa",
+  "NAO alta"
+ ],
+ "periodos": {
+  "NAO baixa": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1,
+     42.2
+    ],
+    [
+     -6.1,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--chuva-nao--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "NAO alta": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1,
+     42.2
+    ],
+    [
+     -6.1,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--chuva-nao--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#f1efe2",
+   "rotulo": "< 100 mm"
+  },
+  {
+   "cor": "#dbe9e4",
+   "rotulo": "100 – 150 mm"
+  },
+  {
+   "cor": "#b7dbe3",
+   "rotulo": "150 – 200 mm"
+  },
+  {
+   "cor": "#86c2dd",
+   "rotulo": "200 – 300 mm"
+  },
+  {
+   "cor": "#539fd0",
+   "rotulo": "300 – 400 mm"
+  },
+  {
+   "cor": "#2f78b7",
+   "rotulo": "400 – 600 mm"
+  },
+  {
+   "cor": "#1f5394",
+   "rotulo": "600 – 800 mm"
+  },
+  {
+   "cor": "#16306b",
+   "rotulo": "≥ 800 mm"
+  }
+ ],
+ "consulta": "dados/imagens/anticiclone--chuva-nao--consulta.json"
+}

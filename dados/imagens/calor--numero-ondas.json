@@ -1,0 +1,156 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/calor--numero-ondas--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< 1 ondas por ano"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "1 – 1,5 ondas por ano"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "1,5 – 1,75 ondas por ano"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "1,75 – 2 ondas por ano"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "2 – 2,25 ondas por ano"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "2,25 – 2,5 ondas por ano"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "2,5 – 2,75 ondas por ano"
+    },
+    {
+     "cor": "#b10026",
+     "rotulo": "≥ 2,75 ondas por ano"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/calor--numero-ondas--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +0,75 ondas"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "+0,75 – +1 ondas"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "+1 – +1,25 ondas"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "+1,25 – +1,5 ondas"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "+1,5 – +1,75 ondas"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "+1,75 – +2 ondas"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "+2 – +2,5 ondas"
+    },
+    {
+     "cor": "#b10026",
+     "rotulo": "≥ +2,5 ondas"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/calor--numero-ondas--consulta.json"
+}

@@ -1,0 +1,74 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -5.000000000000003,
+     46
+    ],
+    [
+     -5.000000000000003,
+     29
+    ],
+    [
+     -40,
+     29
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--geoide--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#f1f7e8",
+   "rotulo": "< 30  m"
+  },
+  {
+   "cor": "#d5ebc4",
+   "rotulo": "30 – 40  m"
+  },
+  {
+   "cor": "#aedaa6",
+   "rotulo": "40 – 45  m"
+  },
+  {
+   "cor": "#80c493",
+   "rotulo": "45 – 50  m"
+  },
+  {
+   "cor": "#4fa784",
+   "rotulo": "50 – 53  m"
+  },
+  {
+   "cor": "#2f8777",
+   "rotulo": "53 – 56  m"
+  },
+  {
+   "cor": "#1d6466",
+   "rotulo": "56 – 60  m"
+  },
+  {
+   "cor": "#0f4350",
+   "rotulo": "≥ 60  m"
+  }
+ ],
+ "consulta": "dados/imagens/magnetismo--geoide--consulta.json"
+}

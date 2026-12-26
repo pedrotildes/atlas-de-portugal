@@ -1,0 +1,82 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--chuva-humida--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#f7fbff",
+     "rotulo": "< 64 % da chuva do ano"
+    },
+    {
+     "cor": "#deebf7",
+     "rotulo": "64 – 66 % da chuva do ano"
+    },
+    {
+     "cor": "#c6dbef",
+     "rotulo": "66 – 68 % da chuva do ano"
+    },
+    {
+     "cor": "#9ecae1",
+     "rotulo": "68 – 70 % da chuva do ano"
+    },
+    {
+     "cor": "#6baed6",
+     "rotulo": "70 – 72 % da chuva do ano"
+    },
+    {
+     "cor": "#4292c6",
+     "rotulo": "72 – 74 % da chuva do ano"
+    },
+    {
+     "cor": "#2171b5",
+     "rotulo": "74 – 76 % da chuva do ano"
+    },
+    {
+     "cor": "#084594",
+     "rotulo": "≥ 76 % da chuva do ano"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/chuva--chuva-humida--consulta.json"
+}

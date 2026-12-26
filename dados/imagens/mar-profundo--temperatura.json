@@ -1,0 +1,302 @@
+{
+ "ordem": [
+  "À superfície",
+  "A 200 metros",
+  "A 500 metros",
+  "A 800 metros",
+  "A 1000 metros",
+  "A 1200 metros",
+  "A 1500 metros",
+  "A 2000 metros"
+ ],
+ "periodos": {
+  "À superfície": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "A 200 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "A 500 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "A 800 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "A 1000 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "A 1200 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "A 1500 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "A 2000 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--temperatura--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#313695",
+   "rotulo": "< 4 °C"
+  },
+  {
+   "cor": "#4575b4",
+   "rotulo": "4 – 6 °C"
+  },
+  {
+   "cor": "#74add1",
+   "rotulo": "6 – 8 °C"
+  },
+  {
+   "cor": "#abd9e9",
+   "rotulo": "8 – 10 °C"
+  },
+  {
+   "cor": "#e0f3f8",
+   "rotulo": "10 – 11 °C"
+  },
+  {
+   "cor": "#ffffbf",
+   "rotulo": "11 – 12 °C"
+  },
+  {
+   "cor": "#fee090",
+   "rotulo": "12 – 13 °C"
+  },
+  {
+   "cor": "#fdae61",
+   "rotulo": "13 – 14 °C"
+  },
+  {
+   "cor": "#f46d43",
+   "rotulo": "14 – 16 °C"
+  },
+  {
+   "cor": "#d73027",
+   "rotulo": "16 – 18 °C"
+  },
+  {
+   "cor": "#a50026",
+   "rotulo": "18 – 20 °C"
+  },
+  {
+   "cor": "#67001f",
+   "rotulo": "≥ 20 °C"
+  }
+ ],
+ "consulta": "dados/imagens/mar-profundo--temperatura--consulta.json"
+}

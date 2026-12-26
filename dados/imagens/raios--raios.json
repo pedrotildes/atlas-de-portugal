@@ -1,0 +1,277 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "O ano inteiro",
+  "Por estação"
+ ],
+ "variantes": {
+  "O ano inteiro": {
+   "ordem": [
+    "2010–2025"
+   ],
+   "periodos": {
+    "2010–2025": {
+     "coordenadas": [
+      [
+       -33,
+       45
+      ],
+      [
+       3.999999999999995,
+       45
+      ],
+      [
+       3.999999999999995,
+       29.000000000000004
+      ],
+      [
+       -33,
+       29.000000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/raios--raios--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< 2 por 100 km² por ano"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "2 – 4 por 100 km² por ano"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "4 – 6 por 100 km² por ano"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "6 – 8 por 100 km² por ano"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "8 – 12 por 100 km² por ano"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "12 – 20 por 100 km² por ano"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "20 – 35 por 100 km² por ano"
+    },
+    {
+     "cor": "#bd0026",
+     "rotulo": "35 – 60 por 100 km² por ano"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "60 – 100 por 100 km² por ano"
+    },
+    {
+     "cor": "#4d0019",
+     "rotulo": "≥ 100 por 100 km² por ano"
+    }
+   ]
+  },
+  "Por estação": {
+   "ordem": [
+    "Inverno (dez.–fev.)",
+    "Primavera (mar.–mai.)",
+    "Verão (jun.–ago.)",
+    "Outono (set.–nov.)"
+   ],
+   "periodos": {
+    "Inverno (dez.–fev.)": {
+     "coordenadas": [
+      [
+       -33,
+       45
+      ],
+      [
+       3.999999999999995,
+       45
+      ],
+      [
+       3.999999999999995,
+       29.000000000000004
+      ],
+      [
+       -33,
+       29.000000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/raios--raios--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "Primavera (mar.–mai.)": {
+     "coordenadas": [
+      [
+       -33,
+       45
+      ],
+      [
+       3.999999999999995,
+       45
+      ],
+      [
+       3.999999999999995,
+       29.000000000000004
+      ],
+      [
+       -33,
+       29.000000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/raios--raios--2-2-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    "Verão (jun.–ago.)": {
+     "coordenadas": [
+      [
+       -33,
+       45
+      ],
+      [
+       3.999999999999995,
+       45
+      ],
+      [
+       3.999999999999995,
+       29.000000000000004
+      ],
+      [
+       -33,
+       29.000000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/raios--raios--2-3-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    "Outono (set.–nov.)": {
+     "coordenadas": [
+      [
+       -33,
+       45
+      ],
+      [
+       3.999999999999995,
+       45
+      ],
+      [
+       3.999999999999995,
+       29.000000000000004
+      ],
+      [
+       -33,
+       29.000000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/raios--raios--2-4-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< 0,5 por 100 km²"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "0,5 – 1 por 100 km²"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "1 – 2 por 100 km²"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "2 – 3 por 100 km²"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "3 – 5 por 100 km²"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "5 – 8 por 100 km²"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "8 – 15 por 100 km²"
+    },
+    {
+     "cor": "#bd0026",
+     "rotulo": "15 – 30 por 100 km²"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "30 – 50 por 100 km²"
+    },
+    {
+     "cor": "#4d0019",
+     "rotulo": "≥ 50 por 100 km²"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/raios--raios--consulta.json"
+}

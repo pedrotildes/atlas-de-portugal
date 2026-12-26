@@ -1,0 +1,603 @@
+{
+ "ordem": [
+  "Ano",
+  "Inverno (dez–fev)",
+  "Primavera (mar–mai)",
+  "Verão (jun–ago)",
+  "Outono (set–nov)",
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro"
+ ],
+ "periodos": {
+  "Ano": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--1.png",
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Inverno (dez–fev)": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--2.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Primavera (mar–mai)": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--3.png",
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Verão (jun–ago)": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--4.png",
+   "classesPresentes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "Outono (set–nov)": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--5.png",
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "Janeiro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--6.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Fevereiro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--7.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Março": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--8.png",
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Abril": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--9.png",
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Maio": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--10.png",
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Junho": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--11.png",
+   "classesPresentes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "Julho": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--12.png",
+   "classesPresentes": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "Agosto": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--13.png",
+   "classesPresentes": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  "Setembro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--14.png",
+   "classesPresentes": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "Outubro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--15.png",
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "Novembro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--16.png",
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Dezembro": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.2
+    ],
+    [
+     -6,
+     42.2
+    ],
+    [
+     -6,
+     36.9
+    ],
+    [
+     -9.7,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/clima--normais-8110-minima--17.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#313695",
+   "rotulo": "< -2 °C"
+  },
+  {
+   "cor": "#3b56a4",
+   "rotulo": "-2 – 0 °C"
+  },
+  {
+   "cor": "#4575b4",
+   "rotulo": "0 – 2 °C"
+  },
+  {
+   "cor": "#5c91c2",
+   "rotulo": "2 – 4 °C"
+  },
+  {
+   "cor": "#74add1",
+   "rotulo": "4 – 6 °C"
+  },
+  {
+   "cor": "#90c3dd",
+   "rotulo": "6 – 8 °C"
+  },
+  {
+   "cor": "#abd9e9",
+   "rotulo": "8 – 10 °C"
+  },
+  {
+   "cor": "#c6e6f0",
+   "rotulo": "10 – 12 °C"
+  },
+  {
+   "cor": "#e0f3f8",
+   "rotulo": "12 – 14 °C"
+  },
+  {
+   "cor": "#f0f9dc",
+   "rotulo": "14 – 16 °C"
+  },
+  {
+   "cor": "#ffffbf",
+   "rotulo": "16 – 18 °C"
+  },
+  {
+   "cor": "#fef0a8",
+   "rotulo": "18 – 20 °C"
+  },
+  {
+   "cor": "#fee090",
+   "rotulo": "20 – 22 °C"
+  },
+  {
+   "cor": "#fec778",
+   "rotulo": "22 – 24 °C"
+  },
+  {
+   "cor": "#fdae61",
+   "rotulo": "24 – 26 °C"
+  },
+  {
+   "cor": "#f88e52",
+   "rotulo": "26 – 28 °C"
+  },
+  {
+   "cor": "#f46d43",
+   "rotulo": "28 – 30 °C"
+  },
+  {
+   "cor": "#e64e35",
+   "rotulo": "30 – 32 °C"
+  },
+  {
+   "cor": "#d73027",
+   "rotulo": "32 – 34 °C"
+  },
+  {
+   "cor": "#be1826",
+   "rotulo": "34 – 36 °C"
+  },
+  {
+   "cor": "#a50026",
+   "rotulo": "≥ 36 °C"
+  }
+ ]
+}

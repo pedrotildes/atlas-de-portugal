@@ -1,0 +1,109 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/mar-aquecer--ano-mais-quente--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -35.75,
+       43.25
+      ],
+      [
+       -20.5,
+       43.25
+      ],
+      [
+       -20.5,
+       33.5
+      ],
+      [
+       -35.75,
+       33.5
+      ]
+     ],
+     "imagem": "dados/imagens/mar-aquecer--ano-mais-quente--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -21.25,
+       36.5
+      ],
+      [
+       -12.5,
+       36.5
+      ],
+      [
+       -12.5,
+       29.25
+      ],
+      [
+       -21.25,
+       29.25
+      ]
+     ],
+     "imagem": "dados/imagens/mar-aquecer--ano-mais-quente--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#d9d9d9",
+   "rotulo": "1982–2014"
+  },
+  {
+   "cor": "#fee0d2",
+   "rotulo": "2015–2019"
+  },
+  {
+   "cor": "#fcbba1",
+   "rotulo": "2020–2021"
+  },
+  {
+   "cor": "#fc9272",
+   "rotulo": "2022"
+  },
+  {
+   "cor": "#fb6a4a",
+   "rotulo": "2023"
+  },
+  {
+   "cor": "#de2d26",
+   "rotulo": "2024"
+  },
+  {
+   "cor": "#a50f15",
+   "rotulo": "2025"
+  }
+ ],
+ "consulta": "dados/imagens/mar-aquecer--ano-mais-quente--consulta.json"
+}

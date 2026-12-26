@@ -1,0 +1,126 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.74999999999999
+    ],
+    [
+     -14,
+     34.74999999999999
+    ]
+   ],
+   "imagem": "dados/imagens/plancton--ano--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -35.75,
+       43.25
+      ],
+      [
+       -20.500000000000004,
+       43.25
+      ],
+      [
+       -20.500000000000004,
+       33.50000000000001
+      ],
+      [
+       -35.75,
+       33.50000000000001
+      ]
+     ],
+     "imagem": "dados/imagens/plancton--ano--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -21.25,
+       36.5
+      ],
+      [
+       -12.5,
+       36.5
+      ],
+      [
+       -12.5,
+       29.250000000000004
+      ],
+      [
+       -21.25,
+       29.250000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/plancton--ano--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#eef6fb",
+   "rotulo": "< 0,07 mg/m³"
+  },
+  {
+   "cor": "#d3e8f2",
+   "rotulo": "0,07 – 0,1 mg/m³"
+  },
+  {
+   "cor": "#b2dadf",
+   "rotulo": "0,1 – 0,15 mg/m³"
+  },
+  {
+   "cor": "#8accbe",
+   "rotulo": "0,15 – 0,2 mg/m³"
+  },
+  {
+   "cor": "#66bc9c",
+   "rotulo": "0,2 – 0,3 mg/m³"
+  },
+  {
+   "cor": "#43a677",
+   "rotulo": "0,3 – 0,4 mg/m³"
+  },
+  {
+   "cor": "#258d56",
+   "rotulo": "0,4 – 0,6 mg/m³"
+  },
+  {
+   "cor": "#0f7139",
+   "rotulo": "0,6 – 1 mg/m³"
+  },
+  {
+   "cor": "#045327",
+   "rotulo": "1 – 2 mg/m³"
+  },
+  {
+   "cor": "#003316",
+   "rotulo": "≥ 2 mg/m³"
+  }
+ ],
+ "consulta": "dados/imagens/plancton--ano--consulta.json"
+}

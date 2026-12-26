@@ -1,0 +1,156 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/calor--ondas-calor--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< 8 dias por ano"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "8 – 12 dias por ano"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "12 – 15 dias por ano"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "15 – 18 dias por ano"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "18 – 21 dias por ano"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "21 – 24 dias por ano"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "24 – 27 dias por ano"
+    },
+    {
+     "cor": "#b10026",
+     "rotulo": "≥ 27 dias por ano"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/calor--ondas-calor--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< +6 dias"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "+6 – +9 dias"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "+9 – +12 dias"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "+12 – +15 dias"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "+15 – +18 dias"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "+18 – +21 dias"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "+21 – +24 dias"
+    },
+    {
+     "cor": "#b10026",
+     "rotulo": "≥ +24 dias"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/calor--ondas-calor--consulta.json"
+}

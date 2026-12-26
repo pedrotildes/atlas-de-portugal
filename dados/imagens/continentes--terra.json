@@ -1,0 +1,805 @@
+{
+ "ordem": [
+  "540 milhões de anos",
+  "500 milhões de anos",
+  "465 milhões de anos",
+  "445 milhões de anos",
+  "420 milhões de anos",
+  "390 milhões de anos",
+  "360 milhões de anos",
+  "340 milhões de anos",
+  "320 milhões de anos",
+  "300 milhões de anos",
+  "280 milhões de anos",
+  "250 milhões de anos",
+  "230 milhões de anos",
+  "200 milhões de anos",
+  "180 milhões de anos",
+  "150 milhões de anos",
+  "130 milhões de anos",
+  "110 milhões de anos",
+  "80 milhões de anos",
+  "65 milhões de anos",
+  "50 milhões de anos",
+  "35 milhões de anos",
+  "20 milhões de anos",
+  "10 milhões de anos",
+  "Hoje"
+ ],
+ "periodos": {
+  "540 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "500 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "465 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "445 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "420 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "390 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "360 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "340 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "320 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--9-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "300 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--10-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "280 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--11-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "250 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--12-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "230 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--13-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "200 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--14-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "180 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--15-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "150 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--16-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "130 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--17-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "110 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--18-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "80 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--19-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "65 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--20-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "50 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--21-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "35 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--22-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "20 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--23-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "10 milhões de anos": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--24-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "Hoje": {
+   "coordenadas": [
+    [
+     -180,
+     85.1
+    ],
+    [
+     180,
+     85.1
+    ],
+    [
+     180,
+     -85.1
+    ],
+    [
+     -180,
+     -85.1
+    ]
+   ],
+   "imagem": "dados/imagens/continentes--terra--25-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#3f6f9f",
+   "rotulo": "Oceano profundo"
+  },
+  {
+   "cor": "#6b9cc4",
+   "rotulo": "Oceano"
+  },
+  {
+   "cor": "#b5dbe8",
+   "rotulo": "Mar pouco fundo"
+  },
+  {
+   "cor": "#ece0b8",
+   "rotulo": "Terras baixas"
+  },
+  {
+   "cor": "#cda66e",
+   "rotulo": "Terras altas"
+  },
+  {
+   "cor": "#8f6640",
+   "rotulo": "Montanhas"
+  }
+ ],
+ "anotacoes": "dados/imagens/continentes--terra--anotacoes.json"
+}

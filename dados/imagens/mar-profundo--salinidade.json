@@ -1,0 +1,313 @@
+{
+ "ordem": [
+  "À superfície",
+  "A 200 metros",
+  "A 500 metros",
+  "A 800 metros",
+  "A 1000 metros",
+  "A 1200 metros",
+  "A 1500 metros",
+  "A 2000 metros"
+ ],
+ "periodos": {
+  "À superfície": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "A 200 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "A 500 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10
+   ]
+  },
+  "A 800 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "A 1000 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "A 1200 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "A 1500 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  "A 2000 metros": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4,
+     46
+    ],
+    [
+     -4,
+     25
+    ],
+    [
+     -40,
+     25
+    ]
+   ],
+   "imagem": "dados/imagens/mar-profundo--salinidade--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#ffffd9",
+   "rotulo": "< 35 g/kg"
+  },
+  {
+   "cor": "#edf8b1",
+   "rotulo": "35 – 35,2 g/kg"
+  },
+  {
+   "cor": "#c7e9b4",
+   "rotulo": "35,2 – 35,4 g/kg"
+  },
+  {
+   "cor": "#7fcdbb",
+   "rotulo": "35,4 – 35,6 g/kg"
+  },
+  {
+   "cor": "#41b6c4",
+   "rotulo": "35,6 – 35,8 g/kg"
+  },
+  {
+   "cor": "#1d91c0",
+   "rotulo": "35,8 – 36 g/kg"
+  },
+  {
+   "cor": "#225ea8",
+   "rotulo": "36 – 36,2 g/kg"
+  },
+  {
+   "cor": "#253494",
+   "rotulo": "36,2 – 36,4 g/kg"
+  },
+  {
+   "cor": "#081d58",
+   "rotulo": "36,4 – 36,6 g/kg"
+  },
+  {
+   "cor": "#3f007d",
+   "rotulo": "36,6 – 37 g/kg"
+  },
+  {
+   "cor": "#200040",
+   "rotulo": "≥ 37 g/kg"
+  }
+ ],
+ "consulta": "dados/imagens/mar-profundo--salinidade--consulta.json"
+}
