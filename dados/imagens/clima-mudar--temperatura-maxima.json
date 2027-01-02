@@ -1,0 +1,188 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Aumento",
+  "Média de cada período"
+ ],
+ "variantes": {
+  "Aumento": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--temperatura-maxima--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#fff5f0",
+     "rotulo": "< +0,8 °C"
+    },
+    {
+     "cor": "#fee0d2",
+     "rotulo": "+0,8 – +1 °C"
+    },
+    {
+     "cor": "#fcbba1",
+     "rotulo": "+1 – +1,2 °C"
+    },
+    {
+     "cor": "#fc9272",
+     "rotulo": "+1,2 – +1,4 °C"
+    },
+    {
+     "cor": "#fb6a4a",
+     "rotulo": "+1,4 – +1,6 °C"
+    },
+    {
+     "cor": "#de2d26",
+     "rotulo": "+1,6 – +1,8 °C"
+    },
+    {
+     "cor": "#a50f15",
+     "rotulo": "≥ +1,8 °C"
+    }
+   ]
+  },
+  "Média de cada período": {
+   "ordem": [
+    "1961–1990",
+    "1996–2025"
+   ],
+   "periodos": {
+    "1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--temperatura-maxima--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "1996–2025": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--temperatura-maxima--2-2-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffcc",
+     "rotulo": "< 17 °C"
+    },
+    {
+     "cor": "#ffeda0",
+     "rotulo": "17 – 18 °C"
+    },
+    {
+     "cor": "#fed976",
+     "rotulo": "18 – 19 °C"
+    },
+    {
+     "cor": "#feb24c",
+     "rotulo": "19 – 20 °C"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "20 – 21 °C"
+    },
+    {
+     "cor": "#fc4e2a",
+     "rotulo": "21 – 22 °C"
+    },
+    {
+     "cor": "#e31a1c",
+     "rotulo": "22 – 23 °C"
+    },
+    {
+     "cor": "#bd0026",
+     "rotulo": "23 – 24 °C"
+    },
+    {
+     "cor": "#800026",
+     "rotulo": "≥ 24 °C"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/clima-mudar--temperatura-maxima--consulta.json"
+}

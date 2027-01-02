@@ -1,0 +1,69 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -40,
+     46
+    ],
+    [
+     -4.999999999999999,
+     46
+    ],
+    [
+     -4.999999999999999,
+     29.000000000000004
+    ],
+    [
+     -40,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--gravidade--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#1f5f8b",
+   "rotulo": "< -60  mGal"
+  },
+  {
+   "cor": "#74aecb",
+   "rotulo": "-60 – -20  mGal"
+  },
+  {
+   "cor": "#efefef",
+   "rotulo": "-20 – +20  mGal"
+  },
+  {
+   "cor": "#f6dc9a",
+   "rotulo": "+20 – +60  mGal"
+  },
+  {
+   "cor": "#eeb04c",
+   "rotulo": "+60 – +100  mGal"
+  },
+  {
+   "cor": "#cf6a1e",
+   "rotulo": "+100 – +200  mGal"
+  },
+  {
+   "cor": "#7d2506",
+   "rotulo": "≥ +200  mGal"
+  }
+ ],
+ "consulta": "dados/imagens/magnetismo--gravidade--consulta.json"
+}

@@ -1,0 +1,116 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/mar-aquecer--temperatura-media--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -35.75,
+       43.25
+      ],
+      [
+       -20.5,
+       43.25
+      ],
+      [
+       -20.5,
+       33.5
+      ],
+      [
+       -35.75,
+       33.5
+      ]
+     ],
+     "imagem": "dados/imagens/mar-aquecer--temperatura-media--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -21.25,
+       36.5
+      ],
+      [
+       -12.5,
+       36.5
+      ],
+      [
+       -12.5,
+       29.25
+      ],
+      [
+       -21.25,
+       29.25
+      ]
+     ],
+     "imagem": "dados/imagens/mar-aquecer--temperatura-media--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#313695",
+   "rotulo": "< 16 °C"
+  },
+  {
+   "cor": "#4575b4",
+   "rotulo": "16 – 17 °C"
+  },
+  {
+   "cor": "#74add1",
+   "rotulo": "17 – 18 °C"
+  },
+  {
+   "cor": "#abd9e9",
+   "rotulo": "18 – 19 °C"
+  },
+  {
+   "cor": "#fee090",
+   "rotulo": "19 – 20 °C"
+  },
+  {
+   "cor": "#fdae61",
+   "rotulo": "20 – 21 °C"
+  },
+  {
+   "cor": "#f46d43",
+   "rotulo": "21 – 22 °C"
+  },
+  {
+   "cor": "#d73027",
+   "rotulo": "≥ 22 °C"
+  }
+ ],
+ "consulta": "dados/imagens/mar-aquecer--temperatura-media--consulta.json"
+}

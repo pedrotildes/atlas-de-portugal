@@ -1,0 +1,414 @@
+{
+ "ordem": [
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro"
+ ],
+ "periodos": {
+  "Janeiro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "Fevereiro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "Março": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "Abril": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "Maio": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Junho": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Julho": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "Agosto": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "Setembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--9-1.png",
+   "outras": [],
+   "classesPresentes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "Outubro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--10-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "Novembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--11-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Dezembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--meses--12-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#313695",
+   "rotulo": "< 13 °C"
+  },
+  {
+   "cor": "#4575b4",
+   "rotulo": "13 – 14 °C"
+  },
+  {
+   "cor": "#74add1",
+   "rotulo": "14 – 15 °C"
+  },
+  {
+   "cor": "#abd9e9",
+   "rotulo": "15 – 16 °C"
+  },
+  {
+   "cor": "#e0f3f8",
+   "rotulo": "16 – 17 °C"
+  },
+  {
+   "cor": "#ffffbf",
+   "rotulo": "17 – 18 °C"
+  },
+  {
+   "cor": "#fee090",
+   "rotulo": "18 – 19 °C"
+  },
+  {
+   "cor": "#fdae61",
+   "rotulo": "19 – 20 °C"
+  },
+  {
+   "cor": "#f46d43",
+   "rotulo": "20 – 21 °C"
+  },
+  {
+   "cor": "#d73027",
+   "rotulo": "21 – 22 °C"
+  },
+  {
+   "cor": "#a50026",
+   "rotulo": "≥ 22 °C"
+  }
+ ],
+ "consulta": "dados/imagens/afloramento--meses--consulta.json"
+}

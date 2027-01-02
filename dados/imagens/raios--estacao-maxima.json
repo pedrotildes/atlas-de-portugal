@@ -1,0 +1,54 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -33,
+     45
+    ],
+    [
+     3.999999999999995,
+     45
+    ],
+    [
+     3.999999999999995,
+     29.000000000000004
+    ],
+    [
+     -33,
+     29.000000000000004
+    ]
+   ],
+   "imagem": "dados/imagens/raios--estacao-maxima--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#2a78d6",
+   "rotulo": "Inverno (dez.–fev.)"
+  },
+  {
+   "cor": "#1baf7a",
+   "rotulo": "Primavera (mar.–mai.)"
+  },
+  {
+   "cor": "#eda100",
+   "rotulo": "Verão (jun.–ago.)"
+  },
+  {
+   "cor": "#d95f02",
+   "rotulo": "Outono (set.–nov.)"
+  }
+ ],
+ "consulta": "dados/imagens/raios--estacao-maxima--consulta.json"
+}

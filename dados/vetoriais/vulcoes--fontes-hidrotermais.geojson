@@ -1,0 +1,20 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-29.55,40.467]},"properties":{"classe":"inferida","nome":"South Kurchatov","profundidade":2900,"temperatura":null,"ano":"1992","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-29.8833,38.9833]},"properties":{"classe":"confirmada","nome":"Luso","profundidade":570,"temperatura":null,"ano":"2018","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.525,37.8417]},"properties":{"classe":"confirmada","nome":"Menez Gwen","profundidade":865,"temperatura":281,"ano":"1994","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.5333,37.8]},"properties":{"classe":"confirmada","nome":"Bubbylon","profundidade":1000,"temperatura":300,"ano":"2010","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-32.2733,37.2933]},"properties":{"classe":"confirmada","nome":"Lucky Strike","profundidade":1740,"temperatura":333,"ano":"1993","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-32.2833,37.2667]},"properties":{"classe":"confirmada","nome":"Evan","profundidade":1775,"temperatura":null,"ano":"2006","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-32.4333,37.15]},"properties":{"classe":"confirmada","nome":"Menez Hom","profundidade":1802,"temperatura":null,"ano":"2002","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-32.42,37.05]},"properties":{"classe":"inferida","nome":"Lucky Strike segment, southern end","profundidade":2600,"temperatura":null,"ano":"1994","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-32.967,36.967]},"properties":{"classe":"inferida","nome":"North FAMOUS","profundidade":2500,"temperatura":null,"ano":"1994","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-33.4333,36.5667]},"properties":{"classe":"confirmada","nome":"Saldanha","profundidade":2300,"temperatura":null,"ano":"1998","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-33.65,36.3833]},"properties":{"classe":"inferida","nome":"AMAR","profundidade":2600,"temperatura":null,"ano":"1992","aguas":"Alto mar"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-33.902,36.23]},"properties":{"classe":"confirmada","nome":"Rainbow","profundidade":2320,"temperatura":362,"ano":"1997","aguas":"Alto mar"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-34.083,36.083]},"properties":{"classe":"inferida","nome":"S AMAR 1","profundidade":2630,"temperatura":null,"ano":"1992","aguas":"Alto mar"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-34.183,35.967]},"properties":{"classe":"inferida","nome":"S AMAR 2","profundidade":2240,"temperatura":null,"ano":"1992","aguas":"Alto mar"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-34.867,35.283]},"properties":{"classe":"inferida","nome":"N Oceanographer","profundidade":2600,"temperatura":null,"ano":"1992","aguas":"Alto mar"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.6,38.55]},"properties":{"classe":"confirmada","nome":"Espalamaca","profundidade":50,"temperatura":35,"ano":"2010","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-26.63,38.23]},"properties":{"classe":"confirmada","nome":"Don Joao de Castro Bank","profundidade":45,"temperatura":121,"ano":"1995","aguas":"Açores (Portugal)"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.316,37.725]},"properties":{"classe":"confirmada","nome":"Ribeira Quente","profundidade":10,"temperatura":null,"ano":"1986","aguas":"Açores (Portugal)"}}
+]}

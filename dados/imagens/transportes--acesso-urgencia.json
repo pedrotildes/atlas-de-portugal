@@ -1,0 +1,112 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.15,
+     42.2
+    ],
+    [
+     -6.15,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/transportes--acesso-urgencia--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -17.35,
+       33.15
+      ],
+      [
+       -16.2,
+       33.15
+      ],
+      [
+       -16.2,
+       32.35
+      ],
+      [
+       -17.35,
+       32.35
+      ]
+     ],
+     "imagem": "dados/imagens/transportes--acesso-urgencia--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -31.35,
+       39.8
+      ],
+      [
+       -24.95,
+       39.8
+      ],
+      [
+       -24.95,
+       36.85
+      ],
+      [
+       -31.35,
+       36.85
+      ]
+     ],
+     "imagem": "dados/imagens/transportes--acesso-urgencia--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#fff3b0",
+   "rotulo": "< 10 min"
+  },
+  {
+   "cor": "#fed976",
+   "rotulo": "10 – 15 min"
+  },
+  {
+   "cor": "#feb24c",
+   "rotulo": "15 – 20 min"
+  },
+  {
+   "cor": "#fd8d3c",
+   "rotulo": "20 – 30 min"
+  },
+  {
+   "cor": "#f03b20",
+   "rotulo": "30 – 45 min"
+  },
+  {
+   "cor": "#bd0026",
+   "rotulo": "45 – 60 min"
+  },
+  {
+   "cor": "#7a0026",
+   "rotulo": "≥ 60 min"
+  }
+ ],
+ "consulta": "dados/imagens/transportes--acesso-urgencia--consulta.json"
+}

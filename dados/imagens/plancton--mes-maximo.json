@@ -1,0 +1,102 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.74999999999999
+    ],
+    [
+     -14,
+     34.74999999999999
+    ]
+   ],
+   "imagem": "dados/imagens/plancton--mes-maximo--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -35.75,
+       43.25
+      ],
+      [
+       -20.500000000000004,
+       43.25
+      ],
+      [
+       -20.500000000000004,
+       33.50000000000001
+      ],
+      [
+       -35.75,
+       33.50000000000001
+      ]
+     ],
+     "imagem": "dados/imagens/plancton--mes-maximo--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -21.25,
+       36.5
+      ],
+      [
+       -12.5,
+       36.5
+      ],
+      [
+       -12.5,
+       29.250000000000004
+      ],
+      [
+       -21.25,
+       29.250000000000004
+      ]
+     ],
+     "imagem": "dados/imagens/plancton--mes-maximo--1-3.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#3d2a8c",
+   "rotulo": "Outubro a fevereiro"
+  },
+  {
+   "cor": "#2a78d6",
+   "rotulo": "Março"
+  },
+  {
+   "cor": "#1baf7a",
+   "rotulo": "Abril"
+  },
+  {
+   "cor": "#eda100",
+   "rotulo": "Maio e junho"
+  },
+  {
+   "cor": "#d95f02",
+   "rotulo": "Julho a setembro"
+  }
+ ],
+ "consulta": "dados/imagens/plancton--mes-maximo--consulta.json"
+}

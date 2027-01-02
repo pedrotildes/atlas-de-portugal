@@ -1,0 +1,175 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     36.900000000000006
+    ],
+    [
+     -9.6,
+     36.900000000000006
+    ]
+   ],
+   "imagem": "dados/imagens/declives--declive-medio--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -31.32,
+       39.75
+      ],
+      [
+       -31.000000000000004,
+       39.75
+      ],
+      [
+       -31.000000000000004,
+       39.35
+      ],
+      [
+       -31.32,
+       39.35
+      ]
+     ],
+     "imagem": "dados/imagens/declives--declive-medio--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -28.88,
+       39.12
+      ],
+      [
+       -26.98,
+       39.12
+      ],
+      [
+       -26.98,
+       38.35
+      ],
+      [
+       -28.88,
+       38.35
+      ]
+     ],
+     "imagem": "dados/imagens/declives--declive-medio--1-3.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -25.9,
+       37.92
+      ],
+      [
+       -24.98,
+       37.92
+      ],
+      [
+       -24.98,
+       36.900000000000006
+      ],
+      [
+       -25.9,
+       36.900000000000006
+      ]
+     ],
+     "imagem": "dados/imagens/declives--declive-medio--1-4.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -17.3,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       32.38
+      ],
+      [
+       -17.3,
+       32.38
+      ]
+     ],
+     "imagem": "dados/imagens/declives--declive-medio--1-5.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -16.2,
+       30.2
+      ],
+      [
+       -15.799999999999999,
+       30.2
+      ],
+      [
+       -15.799999999999999,
+       29.950000000000003
+      ],
+      [
+       -16.2,
+       29.950000000000003
+      ]
+     ],
+     "imagem": "dados/imagens/declives--declive-medio--1-6.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#fff7ec",
+   "rotulo": "< 2 °"
+  },
+  {
+   "cor": "#fee8c8",
+   "rotulo": "2 – 5 °"
+  },
+  {
+   "cor": "#fdd49e",
+   "rotulo": "5 – 10 °"
+  },
+  {
+   "cor": "#fdbb84",
+   "rotulo": "10 – 15 °"
+  },
+  {
+   "cor": "#fc8d59",
+   "rotulo": "15 – 20 °"
+  },
+  {
+   "cor": "#e34a33",
+   "rotulo": "20 – 25 °"
+  },
+  {
+   "cor": "#b30000",
+   "rotulo": "≥ 25 °"
+  }
+ ],
+ "consulta": "dados/imagens/declives--declive-medio--consulta.json"
+}

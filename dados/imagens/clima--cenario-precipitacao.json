@@ -1,0 +1,1392 @@
+{
+ "rotulo": "Estação",
+ "ordem": [
+  "Ano inteiro",
+  "Inverno (dez–fev)",
+  "Primavera (mar–mai)",
+  "Verão (jun–ago)",
+  "Outono (set–nov)"
+ ],
+ "variantes": {
+  "Ano inteiro": {
+   "ordem": [
+    "Referência 1971–2000",
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "Referência 1971–2000": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-1.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-2.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-3.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-4.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-5.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-6.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--1-7.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffd9",
+     "rotulo": "< 500 mm"
+    },
+    {
+     "cor": "#edf8b1",
+     "rotulo": "500 – 700 mm"
+    },
+    {
+     "cor": "#c7e9b4",
+     "rotulo": "700 – 900 mm"
+    },
+    {
+     "cor": "#7fcdbb",
+     "rotulo": "900 – 1100 mm"
+    },
+    {
+     "cor": "#41b6c4",
+     "rotulo": "1100 – 1300 mm"
+    },
+    {
+     "cor": "#1d91c0",
+     "rotulo": "1300 – 1600 mm"
+    },
+    {
+     "cor": "#225ea8",
+     "rotulo": "1600 – 2000 mm"
+    },
+    {
+     "cor": "#253494",
+     "rotulo": "2000 – 2500 mm"
+    },
+    {
+     "cor": "#081d58",
+     "rotulo": "≥ 2500 mm"
+    }
+   ]
+  },
+  "Inverno (dez–fev)": {
+   "ordem": [
+    "Referência 1971–2000",
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "Referência 1971–2000": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-1.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-2.png",
+     "classesPresentes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-3.png",
+     "classesPresentes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-4.png",
+     "classesPresentes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-5.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-6.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--2-7.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffd9",
+     "rotulo": "< 10 mm"
+    },
+    {
+     "cor": "#f2fabc",
+     "rotulo": "10 – 25 mm"
+    },
+    {
+     "cor": "#dcf1b3",
+     "rotulo": "25 – 50 mm"
+    },
+    {
+     "cor": "#bae4b6",
+     "rotulo": "50 – 100 mm"
+    },
+    {
+     "cor": "#86d0bb",
+     "rotulo": "100 – 150 mm"
+    },
+    {
+     "cor": "#5abec1",
+     "rotulo": "150 – 200 mm"
+    },
+    {
+     "cor": "#34a9c3",
+     "rotulo": "200 – 300 mm"
+    },
+    {
+     "cor": "#1e8cbe",
+     "rotulo": "300 – 400 mm"
+    },
+    {
+     "cor": "#2167ac",
+     "rotulo": "400 – 600 mm"
+    },
+    {
+     "cor": "#24489d",
+     "rotulo": "600 – 800 mm"
+    },
+    {
+     "cor": "#1d2e83",
+     "rotulo": "800 – 1200 mm"
+    },
+    {
+     "cor": "#081d58",
+     "rotulo": "≥ 1200 mm"
+    }
+   ]
+  },
+  "Primavera (mar–mai)": {
+   "ordem": [
+    "Referência 1971–2000",
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "Referência 1971–2000": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-1.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-2.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-3.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-4.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-5.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-6.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--3-7.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffd9",
+     "rotulo": "< 10 mm"
+    },
+    {
+     "cor": "#f2fabc",
+     "rotulo": "10 – 25 mm"
+    },
+    {
+     "cor": "#dcf1b3",
+     "rotulo": "25 – 50 mm"
+    },
+    {
+     "cor": "#bae4b6",
+     "rotulo": "50 – 100 mm"
+    },
+    {
+     "cor": "#86d0bb",
+     "rotulo": "100 – 150 mm"
+    },
+    {
+     "cor": "#5abec1",
+     "rotulo": "150 – 200 mm"
+    },
+    {
+     "cor": "#34a9c3",
+     "rotulo": "200 – 300 mm"
+    },
+    {
+     "cor": "#1e8cbe",
+     "rotulo": "300 – 400 mm"
+    },
+    {
+     "cor": "#2167ac",
+     "rotulo": "400 – 600 mm"
+    },
+    {
+     "cor": "#24489d",
+     "rotulo": "600 – 800 mm"
+    },
+    {
+     "cor": "#1d2e83",
+     "rotulo": "800 – 1200 mm"
+    },
+    {
+     "cor": "#081d58",
+     "rotulo": "≥ 1200 mm"
+    }
+   ]
+  },
+  "Verão (jun–ago)": {
+   "ordem": [
+    "Referência 1971–2000",
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "Referência 1971–2000": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-1.png",
+     "classesPresentes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-2.png",
+     "classesPresentes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-3.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-4.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-5.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-6.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--4-7.png",
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffd9",
+     "rotulo": "< 10 mm"
+    },
+    {
+     "cor": "#f2fabc",
+     "rotulo": "10 – 25 mm"
+    },
+    {
+     "cor": "#dcf1b3",
+     "rotulo": "25 – 50 mm"
+    },
+    {
+     "cor": "#bae4b6",
+     "rotulo": "50 – 100 mm"
+    },
+    {
+     "cor": "#86d0bb",
+     "rotulo": "100 – 150 mm"
+    },
+    {
+     "cor": "#5abec1",
+     "rotulo": "150 – 200 mm"
+    },
+    {
+     "cor": "#34a9c3",
+     "rotulo": "200 – 300 mm"
+    },
+    {
+     "cor": "#1e8cbe",
+     "rotulo": "300 – 400 mm"
+    },
+    {
+     "cor": "#2167ac",
+     "rotulo": "400 – 600 mm"
+    },
+    {
+     "cor": "#24489d",
+     "rotulo": "600 – 800 mm"
+    },
+    {
+     "cor": "#1d2e83",
+     "rotulo": "800 – 1200 mm"
+    },
+    {
+     "cor": "#081d58",
+     "rotulo": "≥ 1200 mm"
+    }
+   ]
+  },
+  "Outono (set–nov)": {
+   "ordem": [
+    "Referência 1971–2000",
+    "RCP4.5 · 2011–2040",
+    "RCP4.5 · 2041–2070",
+    "RCP4.5 · 2071–2100",
+    "RCP8.5 · 2011–2040",
+    "RCP8.5 · 2041–2070",
+    "RCP8.5 · 2071–2100"
+   ],
+   "periodos": {
+    "Referência 1971–2000": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-1.png",
+     "classesPresentes": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-2.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-3.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP4.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-4.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2011–2040": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-5.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2041–2070": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-6.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    "RCP8.5 · 2071–2100": {
+     "coordenadas": [
+      [
+       -9.517029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       42.15171
+      ],
+      [
+       -6.187029,
+       36.96171
+      ],
+      [
+       -9.517029,
+       36.96171
+      ]
+     ],
+     "imagem": "dados/imagens/clima--cenario-precipitacao--5-7.png",
+     "classesPresentes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffd9",
+     "rotulo": "< 10 mm"
+    },
+    {
+     "cor": "#f2fabc",
+     "rotulo": "10 – 25 mm"
+    },
+    {
+     "cor": "#dcf1b3",
+     "rotulo": "25 – 50 mm"
+    },
+    {
+     "cor": "#bae4b6",
+     "rotulo": "50 – 100 mm"
+    },
+    {
+     "cor": "#86d0bb",
+     "rotulo": "100 – 150 mm"
+    },
+    {
+     "cor": "#5abec1",
+     "rotulo": "150 – 200 mm"
+    },
+    {
+     "cor": "#34a9c3",
+     "rotulo": "200 – 300 mm"
+    },
+    {
+     "cor": "#1e8cbe",
+     "rotulo": "300 – 400 mm"
+    },
+    {
+     "cor": "#2167ac",
+     "rotulo": "400 – 600 mm"
+    },
+    {
+     "cor": "#24489d",
+     "rotulo": "600 – 800 mm"
+    },
+    {
+     "cor": "#1d2e83",
+     "rotulo": "800 – 1200 mm"
+    },
+    {
+     "cor": "#081d58",
+     "rotulo": "≥ 1200 mm"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/clima--cenario-precipitacao--consulta.json"
+}

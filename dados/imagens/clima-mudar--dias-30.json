@@ -1,0 +1,176 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Aumento",
+  "Média de cada período"
+ ],
+ "variantes": {
+  "Aumento": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--dias-30--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#fff5eb",
+     "rotulo": "< +5 dias"
+    },
+    {
+     "cor": "#fee6ce",
+     "rotulo": "+5 – +10 dias"
+    },
+    {
+     "cor": "#fdd0a2",
+     "rotulo": "+10 – +15 dias"
+    },
+    {
+     "cor": "#fdae6b",
+     "rotulo": "+15 – +20 dias"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "+20 – +25 dias"
+    },
+    {
+     "cor": "#e6550d",
+     "rotulo": "+25 – +30 dias"
+    },
+    {
+     "cor": "#a63603",
+     "rotulo": "≥ +30 dias"
+    }
+   ]
+  },
+  "Média de cada período": {
+   "ordem": [
+    "1961–1990",
+    "1996–2025"
+   ],
+   "periodos": {
+    "1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--dias-30--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    "1996–2025": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/clima-mudar--dias-30--2-2-1.png",
+     "outras": [],
+     "classesPresentes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#fff5eb",
+     "rotulo": "< 10 dias por ano"
+    },
+    {
+     "cor": "#fee6ce",
+     "rotulo": "10 – 20 dias por ano"
+    },
+    {
+     "cor": "#fdd0a2",
+     "rotulo": "20 – 40 dias por ano"
+    },
+    {
+     "cor": "#fdae6b",
+     "rotulo": "40 – 60 dias por ano"
+    },
+    {
+     "cor": "#fd8d3c",
+     "rotulo": "60 – 80 dias por ano"
+    },
+    {
+     "cor": "#e6550d",
+     "rotulo": "80 – 100 dias por ano"
+    },
+    {
+     "cor": "#a63603",
+     "rotulo": "≥ 100 dias por ano"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/clima-mudar--dias-30--consulta.json"
+}

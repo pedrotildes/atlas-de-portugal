@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.367901197382679,
+   42.23693063026919
+  ],
+  [
+   -6.153982071202631,
+   42.23693063026919
+  ],
+  [
+   -6.153982071202631,
+   36.79382919435258
+  ],
+  [
+   -11.367901197382679,
+   36.79382919435258
+  ]
+ ],
+ "imagem": "dados/imagens/povoamento--pnpot-sistema-urbano.png",
+ "legenda": "dados/imagens/povoamento--pnpot-sistema-urbano-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 314.58436926563513,
+  "concordancia": 0.943
+ }
+}

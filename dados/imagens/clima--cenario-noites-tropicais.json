@@ -1,0 +1,270 @@
+{
+ "ordem": [
+  "Referência 1971–2000",
+  "RCP4.5 · 2011–2040",
+  "RCP4.5 · 2041–2070",
+  "RCP4.5 · 2071–2100",
+  "RCP8.5 · 2011–2040",
+  "RCP8.5 · 2041–2070",
+  "RCP8.5 · 2071–2100"
+ ],
+ "periodos": {
+  "Referência 1971–2000": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--1.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "RCP4.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--2.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP4.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--3.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP4.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--4.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "RCP8.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--5.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP8.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--6.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "RCP8.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-noites-tropicais--7.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#fff7f3",
+   "rotulo": "0 dias"
+  },
+  {
+   "cor": "#fde0dd",
+   "rotulo": "1–4 dias"
+  },
+  {
+   "cor": "#fcc5c0",
+   "rotulo": "5–9 dias"
+  },
+  {
+   "cor": "#fa9fb5",
+   "rotulo": "10–19 dias"
+  },
+  {
+   "cor": "#f768a1",
+   "rotulo": "20–29 dias"
+  },
+  {
+   "cor": "#dd3497",
+   "rotulo": "30–44 dias"
+  },
+  {
+   "cor": "#ae017e",
+   "rotulo": "45–59 dias"
+  },
+  {
+   "cor": "#7a0177",
+   "rotulo": "60–89 dias"
+  },
+  {
+   "cor": "#49006a",
+   "rotulo": "≥ 90 dias"
+  }
+ ],
+ "consulta": "dados/imagens/clima--cenario-noites-tropicais--consulta.json"
+}

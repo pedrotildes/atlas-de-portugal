@@ -1,0 +1,154 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--dias-chuva--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#f7fbff",
+     "rotulo": "< 60 dias por ano"
+    },
+    {
+     "cor": "#deebf7",
+     "rotulo": "60 – 70 dias por ano"
+    },
+    {
+     "cor": "#c6dbef",
+     "rotulo": "70 – 80 dias por ano"
+    },
+    {
+     "cor": "#9ecae1",
+     "rotulo": "80 – 90 dias por ano"
+    },
+    {
+     "cor": "#6baed6",
+     "rotulo": "90 – 100 dias por ano"
+    },
+    {
+     "cor": "#4292c6",
+     "rotulo": "100 – 110 dias por ano"
+    },
+    {
+     "cor": "#2171b5",
+     "rotulo": "110 – 120 dias por ano"
+    },
+    {
+     "cor": "#084594",
+     "rotulo": "≥ 120 dias por ano"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--dias-chuva--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#8c510a",
+     "rotulo": "< -12 dias"
+    },
+    {
+     "cor": "#bf812d",
+     "rotulo": "-12 – -9 dias"
+    },
+    {
+     "cor": "#dfc27d",
+     "rotulo": "-9 – -6 dias"
+    },
+    {
+     "cor": "#f6e8c3",
+     "rotulo": "-6 – -3 dias"
+    },
+    {
+     "cor": "#c7eae5",
+     "rotulo": "-3 – 0 dias"
+    },
+    {
+     "cor": "#80cdc1",
+     "rotulo": "0 – +3 dias"
+    },
+    {
+     "cor": "#35978f",
+     "rotulo": "+3 – +6 dias"
+    },
+    {
+     "cor": "#01665e",
+     "rotulo": "≥ +6 dias"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/chuva--dias-chuva--consulta.json"
+}

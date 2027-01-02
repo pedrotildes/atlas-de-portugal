@@ -1,0 +1,155 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--chuva-max-dia--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#f7fbff",
+     "rotulo": "< 30 mm"
+    },
+    {
+     "cor": "#deebf7",
+     "rotulo": "30 – 35 mm"
+    },
+    {
+     "cor": "#c6dbef",
+     "rotulo": "35 – 40 mm"
+    },
+    {
+     "cor": "#9ecae1",
+     "rotulo": "40 – 45 mm"
+    },
+    {
+     "cor": "#6baed6",
+     "rotulo": "45 – 50 mm"
+    },
+    {
+     "cor": "#4292c6",
+     "rotulo": "50 – 55 mm"
+    },
+    {
+     "cor": "#2171b5",
+     "rotulo": "55 – 65 mm"
+    },
+    {
+     "cor": "#084594",
+     "rotulo": "≥ 65 mm"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--chuva-max-dia--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#8c510a",
+     "rotulo": "< -4 mm"
+    },
+    {
+     "cor": "#bf812d",
+     "rotulo": "-4 – -2 mm"
+    },
+    {
+     "cor": "#dfc27d",
+     "rotulo": "-2 – 0 mm"
+    },
+    {
+     "cor": "#f6e8c3",
+     "rotulo": "0 – +2 mm"
+    },
+    {
+     "cor": "#c7eae5",
+     "rotulo": "+2 – +4 mm"
+    },
+    {
+     "cor": "#80cdc1",
+     "rotulo": "+4 – +6 mm"
+    },
+    {
+     "cor": "#35978f",
+     "rotulo": "+6 – +8 mm"
+    },
+    {
+     "cor": "#01665e",
+     "rotulo": "≥ +8 mm"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/chuva--chuva-max-dia--consulta.json"
+}

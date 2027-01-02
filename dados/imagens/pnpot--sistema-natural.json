@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -12.129107282371967,
+   42.161797337330015
+  ],
+  [
+   -6.006170478455493,
+   42.161797337330015
+  ],
+  [
+   -6.006170478455493,
+   36.84862195454727
+  ],
+  [
+   -12.129107282371967,
+   36.84862195454727
+  ]
+ ],
+ "imagem": "dados/imagens/pnpot--sistema-natural.png",
+ "legenda": "dados/imagens/pnpot--sistema-natural-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 326.25980331243295,
+  "concordancia": 0.892
+ }
+}

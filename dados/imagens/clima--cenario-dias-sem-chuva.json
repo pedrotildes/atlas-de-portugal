@@ -1,0 +1,276 @@
+{
+ "ordem": [
+  "Referência 1971–2000",
+  "RCP4.5 · 2011–2040",
+  "RCP4.5 · 2041–2070",
+  "RCP4.5 · 2071–2100",
+  "RCP8.5 · 2011–2040",
+  "RCP8.5 · 2041–2070",
+  "RCP8.5 · 2071–2100"
+ ],
+ "periodos": {
+  "Referência 1971–2000": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--1.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP4.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--2.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP4.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--3.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "RCP4.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--4.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "RCP8.5 · 2011–2040": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--5.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "RCP8.5 · 2041–2070": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--6.png",
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "RCP8.5 · 2071–2100": {
+   "coordenadas": [
+    [
+     -9.517029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     42.15171
+    ],
+    [
+     -6.187029,
+     36.96171
+    ],
+    [
+     -9.517029,
+     36.96171
+    ]
+   ],
+   "imagem": "dados/imagens/clima--cenario-dias-sem-chuva--7.png",
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#ffffe5",
+   "rotulo": "≤ 59 dias"
+  },
+  {
+   "cor": "#fff7bc",
+   "rotulo": "60–74 dias"
+  },
+  {
+   "cor": "#fee391",
+   "rotulo": "75–89 dias"
+  },
+  {
+   "cor": "#fec44f",
+   "rotulo": "90–104 dias"
+  },
+  {
+   "cor": "#fe9929",
+   "rotulo": "105–119 dias"
+  },
+  {
+   "cor": "#ec7014",
+   "rotulo": "120–134 dias"
+  },
+  {
+   "cor": "#cc4c02",
+   "rotulo": "135–149 dias"
+  },
+  {
+   "cor": "#993404",
+   "rotulo": "150–174 dias"
+  },
+  {
+   "cor": "#662506",
+   "rotulo": "175–199 dias"
+  },
+  {
+   "cor": "#3f1703",
+   "rotulo": "≥ 200 dias"
+  }
+ ],
+ "consulta": "dados/imagens/clima--cenario-dias-sem-chuva--consulta.json"
+}

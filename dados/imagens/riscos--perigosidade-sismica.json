@@ -1,0 +1,159 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.7,
+     42.3
+    ],
+    [
+     -6.099999999999999,
+     42.3
+    ],
+    [
+     -6.099999999999999,
+     36.79999999999999
+    ],
+    [
+     -9.7,
+     36.79999999999999
+    ]
+   ],
+   "imagem": "dados/imagens/riscos--perigosidade-sismica--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -31.4,
+       39.9
+      ],
+      [
+       -30.900000000000002,
+       39.9
+      ],
+      [
+       -30.900000000000002,
+       39.199999999999996
+      ],
+      [
+       -31.4,
+       39.199999999999996
+      ]
+     ],
+     "imagem": "dados/imagens/riscos--perigosidade-sismica--1-2.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -28.9,
+       39.2
+      ],
+      [
+       -26.900000000000002,
+       39.2
+      ],
+      [
+       -26.900000000000002,
+       38.3
+      ],
+      [
+       -28.9,
+       38.3
+      ]
+     ],
+     "imagem": "dados/imagens/riscos--perigosidade-sismica--1-3.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -25.9,
+       38
+      ],
+      [
+       -24.900000000000002,
+       38
+      ],
+      [
+       -24.900000000000002,
+       36.8
+      ],
+      [
+       -25.9,
+       36.8
+      ]
+     ],
+     "imagem": "dados/imagens/riscos--perigosidade-sismica--1-4.png"
+    },
+    {
+     "coordenadas": [
+      [
+       -17.4,
+       33.2
+      ],
+      [
+       -16.2,
+       33.2
+      ],
+      [
+       -16.2,
+       32.3
+      ],
+      [
+       -17.4,
+       32.3
+      ]
+     ],
+     "imagem": "dados/imagens/riscos--perigosidade-sismica--1-5.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#ffffcc",
+   "rotulo": "< 0,03 g"
+  },
+  {
+   "cor": "#ffeda0",
+   "rotulo": "0,03 – 0,05 g"
+  },
+  {
+   "cor": "#fed976",
+   "rotulo": "0,05 – 0,07 g"
+  },
+  {
+   "cor": "#feb24c",
+   "rotulo": "0,07 – 0,1 g"
+  },
+  {
+   "cor": "#fd8d3c",
+   "rotulo": "0,1 – 0,13 g"
+  },
+  {
+   "cor": "#fc4e2a",
+   "rotulo": "0,13 – 0,16 g"
+  },
+  {
+   "cor": "#e31a1c",
+   "rotulo": "0,16 – 0,2 g"
+  },
+  {
+   "cor": "#b10026",
+   "rotulo": "≥ 0,2 g"
+  }
+ ],
+ "consulta": "dados/imagens/riscos--perigosidade-sismica--consulta.json"
+}

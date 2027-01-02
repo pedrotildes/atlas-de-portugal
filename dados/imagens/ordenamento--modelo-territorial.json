@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.35489615122057,
+   42.20608511470511
+  ],
+  [
+   -6.15911688040235,
+   42.20608511470511
+  ],
+  [
+   -6.15911688040235,
+   36.83118025210161
+  ],
+  [
+   -11.35489615122057,
+   36.83118025210161
+  ]
+ ],
+ "imagem": "dados/imagens/ordenamento--modelo-territorial.png",
+ "legenda": "dados/imagens/ordenamento--modelo-territorial-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 320.25336469021386,
+  "concordancia": 0.915
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.343375878777445,
+   42.20770183832866
+  ],
+  [
+   -6.1596459108257555,
+   42.20770183832866
+  ],
+  [
+   -6.1596459108257555,
+   36.829941393627756
+  ],
+  [
+   -11.343375878777445,
+   36.829941393627756
+  ]
+ ],
+ "imagem": "dados/imagens/pnpot--territorios-pressao.png",
+ "legenda": "dados/imagens/pnpot--territorios-pressao-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 315.83566914579194,
+  "concordancia": 0.974
+ }
+}

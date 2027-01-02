@@ -1,0 +1,79 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -40.016666666666666,
+     46.016666666666666
+    ],
+    [
+     -5.016666666666665,
+     46.016666666666666
+    ],
+    [
+     -5.016666666666665,
+     29.01666666666667
+    ],
+    [
+     -40.016666666666666,
+     29.01666666666667
+    ]
+   ],
+   "imagem": "dados/imagens/magnetismo--idade-fundo--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#c62f1b",
+   "rotulo": "< 10  milhões de anos"
+  },
+  {
+   "cor": "#ec6b2d",
+   "rotulo": "10 – 20  milhões de anos"
+  },
+  {
+   "cor": "#f7a65a",
+   "rotulo": "20 – 40  milhões de anos"
+  },
+  {
+   "cor": "#fbd98f",
+   "rotulo": "40 – 60  milhões de anos"
+  },
+  {
+   "cor": "#d9e7a0",
+   "rotulo": "60 – 80  milhões de anos"
+  },
+  {
+   "cor": "#94cfa0",
+   "rotulo": "80 – 100  milhões de anos"
+  },
+  {
+   "cor": "#4fa9a8",
+   "rotulo": "100 – 120  milhões de anos"
+  },
+  {
+   "cor": "#2f73a6",
+   "rotulo": "120 – 140  milhões de anos"
+  },
+  {
+   "cor": "#2b3f8c",
+   "rotulo": "≥ 140  milhões de anos"
+  }
+ ],
+ "consulta": "dados/imagens/magnetismo--idade-fundo--consulta.json"
+}

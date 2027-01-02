@@ -1,0 +1,26 @@
+{
+ "coordenadas": [
+  [
+   -11.348339859190812,
+   42.23708877294443
+  ],
+  [
+   -6.161749974089961,
+   42.23708877294443
+  ],
+  [
+   -6.161749974089961,
+   36.79992886114154
+  ],
+  [
+   -11.348339859190812,
+   36.79992886114154
+  ]
+ ],
+ "imagem": "dados/imagens/transportes--pnpot-conetividade.png",
+ "legenda": "dados/imagens/transportes--pnpot-conetividade-legenda.png",
+ "ajuste": {
+  "metrosPorPixel": 310.8528717682693,
+  "concordancia": 0.881
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "ordem": [
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro"
+ ],
+ "periodos": {
+  "Janeiro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Fevereiro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Março": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6
+   ]
+  },
+  "Abril": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6
+   ]
+  },
+  "Maio": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Junho": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Julho": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Agosto": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Setembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--9-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Outubro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--10-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "Novembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--11-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "Dezembro": {
+   "coordenadas": [
+    [
+     -14,
+     42
+    ],
+    [
+     -7,
+     42
+    ],
+    [
+     -7,
+     34.75
+    ],
+    [
+     -14,
+     34.75
+    ]
+   ],
+   "imagem": "dados/imagens/afloramento--latitude--12-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#053061",
+   "rotulo": "< -2 °C"
+  },
+  {
+   "cor": "#2166ac",
+   "rotulo": "-2 – -1,5 °C"
+  },
+  {
+   "cor": "#4393c3",
+   "rotulo": "-1,5 – -1 °C"
+  },
+  {
+   "cor": "#92c5de",
+   "rotulo": "-1 – -0,5 °C"
+  },
+  {
+   "cor": "#d1e5f0",
+   "rotulo": "-0,5 – -0,2 °C"
+  },
+  {
+   "cor": "#f7f7f7",
+   "rotulo": "-0,2 – +0,2 °C"
+  },
+  {
+   "cor": "#fddbc7",
+   "rotulo": "+0,2 – +0,5 °C"
+  },
+  {
+   "cor": "#d6604d",
+   "rotulo": "≥ +0,5 °C"
+  }
+ ],
+ "consulta": "dados/imagens/afloramento--latitude--consulta.json"
+}

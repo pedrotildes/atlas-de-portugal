@@ -1,0 +1,86 @@
+{
+ "ordem": [
+  ""
+ ],
+ "periodos": {
+  "": {
+   "coordenadas": [
+    [
+     -9.6,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     42.2
+    ],
+    [
+     -6.1499999999999995,
+     36.9
+    ],
+    [
+     -9.6,
+     36.9
+    ]
+   ],
+   "imagem": "dados/imagens/ar--gramineas--1-1.png",
+   "outras": [
+    {
+     "coordenadas": [
+      [
+       -17.3,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       33.15
+      ],
+      [
+       -16.250000000000004,
+       32.37499999999999
+      ],
+      [
+       -17.3,
+       32.37499999999999
+      ]
+     ],
+     "imagem": "dados/imagens/ar--gramineas--1-2.png"
+    }
+   ],
+   "classesPresentes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#fff7bc",
+   "rotulo": "< 500 grãos·dia/m³ por ano"
+  },
+  {
+   "cor": "#fee391",
+   "rotulo": "500 – 1000 grãos·dia/m³ por ano"
+  },
+  {
+   "cor": "#fec44f",
+   "rotulo": "1000 – 2000 grãos·dia/m³ por ano"
+  },
+  {
+   "cor": "#fe9929",
+   "rotulo": "2000 – 3000 grãos·dia/m³ por ano"
+  },
+  {
+   "cor": "#d95f0e",
+   "rotulo": "3000 – 4500 grãos·dia/m³ por ano"
+  },
+  {
+   "cor": "#993404",
+   "rotulo": "≥ 4500 grãos·dia/m³ por ano"
+  }
+ ],
+ "consulta": "dados/imagens/ar--gramineas--consulta.json"
+}

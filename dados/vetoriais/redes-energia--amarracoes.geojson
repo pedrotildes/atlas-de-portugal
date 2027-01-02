@@ -1,0 +1,21 @@
+{"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.64756,38.5251]},"properties":{"nome":"Faial","cabos":"Azores Fiber Optic System (AFOS); Flores-Corvo Cable System","n":2}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-27.96348,39.01103]},"properties":{"nome":"Graciosa","cabos":"Azores Fiber Optic System (AFOS); Flores-Corvo Cable System","n":2}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.11055,39.67194]},"properties":{"nome":"Corvo","cabos":"Flores-Corvo Cable System","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-31.12852,39.46221]},"properties":{"nome":"Flores","cabos":"Flores-Corvo Cable System","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.46123,38.43229]},"properties":{"nome":"São Mateus (Terceira)","cabos":"Azores Fiber Optic System (AFOS)","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-28.21319,38.68385]},"properties":{"nome":"Velas","cabos":"Azores Fiber Optic System (AFOS)","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.34767,33.04732]},"properties":{"nome":"Porto Santo","cabos":"CAM Ring","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.90895,32.64687]},"properties":{"nome":"Funchal","cabos":"CAM Ring; Continente-Madeira; EllaLink; New CAM Ring","n":4}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-27.21582,38.65852]},"properties":{"nome":"Angra do Heroísmo","cabos":"Azores Fiber Optic System (AFOS)","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.14127,36.95676]},"properties":{"nome":"Vila do Porto","cabos":"Azores Fiber Optic System (AFOS)","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.10275,38.44269]},"properties":{"nome":"Sesimbra","cabos":"BUGIO; Equiano; Europe India Gateway (EIG); Sagres; SAT-3","n":5}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.77454,37.07339]},"properties":{"nome":"Burgau","cabos":"Sagres","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.33156,38.69016]},"properties":{"nome":"Carcavelos","cabos":"2Africa; Africa Coast to Europe (ACE); BUGIO; Columbus-III Azores-Portugal; Continente-Madeira; Medusa Submarine Cable System; New CAM Ring; Olisipo","n":8}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-9.10739,38.64228]},"properties":{"nome":"Seixal","cabos":"MainOne; Tata TGN-Western Europe West; West Africa Cable System (WACS)","n":3}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-8.8696,37.95719]},"properties":{"nome":"Sines","cabos":"EllaLink; New CAM Ring; Nuvem; Olisipo","n":4}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.66876,37.73922]},"properties":{"nome":"Ponta Delgada","cabos":"Azores Fiber Optic System (AFOS); CAM Ring; Columbus-III Azores-Portugal","n":3}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-27.25033,38.6657]},"properties":{"nome":"Terceira (Praia da Vitória)","cabos":"New CAM Ring","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-16.76318,32.71938]},"properties":{"nome":"Machico","cabos":"New CAM Ring","n":1}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-25.6768,37.74038]},"properties":{"nome":"São Miguel","cabos":"New CAM Ring; Nuvem; Sol","n":3}}
+]}

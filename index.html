@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Atlas interativo de Portugal: aspetos físicos e naturais e aspetos humanos." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>" />
+    <title>Atlas de Portugal</title>
+    <style>html.com-entrada{background:#071622}</style>
+    <script>
+      // Página de entrada: o fundo escuro e o primeiro mapa pedidos já, sem esperar pelo código do atlas
+      // (a mesma regra que enderecoDeEntrada, em src/interface/endereco.ts, e a mesma condição que em Entrada.tsx).
+      if (!/[#&](tema|camadas|base|limites|municipio|guiao|atlas)=[^&]/.test(location.hash)) {
+        document.documentElement.classList.add('com-entrada');
+        const primeiro = document.createElement('link');
+        primeiro.rel = 'preload';
+        primeiro.as = 'image';
+        primeiro.href = 'dados/entrada/relevo-' + (matchMedia('(max-aspect-ratio: 3/5)').matches ? 'alta' : 'deitada') + '.webp';
+        document.head.append(primeiro);
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-DAug-Mc3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BHVt1XX1.css">
+  </head>
+  <body>
+    <div id="raiz"></div>
+  </body>
+</html>

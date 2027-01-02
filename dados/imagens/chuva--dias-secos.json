@@ -1,0 +1,156 @@
+{
+ "rotulo": "Mostrar",
+ "ordem": [
+  "Média de 1991–2020",
+  "Mudança desde 1961–1990"
+ ],
+ "variantes": {
+  "Média de 1991–2020": {
+   "ordem": [
+    "1991–2020"
+   ],
+   "periodos": {
+    "1991–2020": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--dias-secos--1-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#ffffe5",
+     "rotulo": "< 35 dias"
+    },
+    {
+     "cor": "#fff7bc",
+     "rotulo": "35 – 45 dias"
+    },
+    {
+     "cor": "#fee391",
+     "rotulo": "45 – 55 dias"
+    },
+    {
+     "cor": "#fec44f",
+     "rotulo": "55 – 65 dias"
+    },
+    {
+     "cor": "#fe9929",
+     "rotulo": "65 – 75 dias"
+    },
+    {
+     "cor": "#ec7014",
+     "rotulo": "75 – 85 dias"
+    },
+    {
+     "cor": "#cc4c02",
+     "rotulo": "85 – 95 dias"
+    },
+    {
+     "cor": "#8c2d04",
+     "rotulo": "≥ 95 dias"
+    }
+   ]
+  },
+  "Mudança desde 1961–1990": {
+   "ordem": [
+    "1996–2025 face a 1961–1990"
+   ],
+   "periodos": {
+    "1996–2025 face a 1961–1990": {
+     "coordenadas": [
+      [
+       -9.6,
+       42.2
+      ],
+      [
+       -6.1,
+       42.2
+      ],
+      [
+       -6.1,
+       36.9
+      ],
+      [
+       -9.6,
+       36.9
+      ]
+     ],
+     "imagem": "dados/imagens/chuva--dias-secos--2-1-1.png",
+     "outras": [],
+     "classesPresentes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   },
+   "legendaClasses": [
+    {
+     "cor": "#01665e",
+     "rotulo": "< -12 dias"
+    },
+    {
+     "cor": "#35978f",
+     "rotulo": "-12 – -8 dias"
+    },
+    {
+     "cor": "#80cdc1",
+     "rotulo": "-8 – -4 dias"
+    },
+    {
+     "cor": "#c7eae5",
+     "rotulo": "-4 – 0 dias"
+    },
+    {
+     "cor": "#f6e8c3",
+     "rotulo": "0 – +4 dias"
+    },
+    {
+     "cor": "#dfc27d",
+     "rotulo": "+4 – +8 dias"
+    },
+    {
+     "cor": "#bf812d",
+     "rotulo": "+8 – +12 dias"
+    },
+    {
+     "cor": "#8c510a",
+     "rotulo": "≥ +12 dias"
+    }
+   ]
+  }
+ },
+ "consulta": "dados/imagens/chuva--dias-secos--consulta.json"
+}

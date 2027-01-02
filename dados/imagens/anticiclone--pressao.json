@@ -1,0 +1,428 @@
+{
+ "ordem": [
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro"
+ ],
+ "periodos": {
+  "Janeiro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--1-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "Fevereiro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--2-1.png",
+   "outras": [],
+   "classesPresentes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Março": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--3-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Abril": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--4-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Maio": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--5-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Junho": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--6-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Julho": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--7-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "Agosto": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--8-1.png",
+   "outras": [],
+   "classesPresentes": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Setembro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--9-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Outubro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--10-1.png",
+   "outras": [],
+   "classesPresentes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Novembro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--11-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "Dezembro": {
+   "coordenadas": [
+    [
+     -75,
+     72
+    ],
+    [
+     25,
+     72
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     -75,
+     15
+    ]
+   ],
+   "imagem": "dados/imagens/anticiclone--pressao--12-1.png",
+   "outras": [],
+   "classesPresentes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ },
+ "legendaClasses": [
+  {
+   "cor": "#1c2f6e",
+   "rotulo": "< 992 hPa"
+  },
+  {
+   "cor": "#27498f",
+   "rotulo": "992 – 996 hPa"
+  },
+  {
+   "cor": "#3a68b0",
+   "rotulo": "996 – 1000 hPa"
+  },
+  {
+   "cor": "#5f8cc9",
+   "rotulo": "1000 – 1004 hPa"
+  },
+  {
+   "cor": "#8fb2dd",
+   "rotulo": "1004 – 1008 hPa"
+  },
+  {
+   "cor": "#c2d7ec",
+   "rotulo": "1008 – 1012 hPa"
+  },
+  {
+   "cor": "#efefea",
+   "rotulo": "1012 – 1016 hPa"
+  },
+  {
+   "cor": "#fbdcb0",
+   "rotulo": "1016 – 1020 hPa"
+  },
+  {
+   "cor": "#f5b565",
+   "rotulo": "1020 – 1024 hPa"
+  },
+  {
+   "cor": "#e58a2c",
+   "rotulo": "1024 – 1028 hPa"
+  },
+  {
+   "cor": "#b85b10",
+   "rotulo": "≥ 1028 hPa"
+  }
+ ],
+ "consulta": "dados/imagens/anticiclone--pressao--consulta.json"
+}
